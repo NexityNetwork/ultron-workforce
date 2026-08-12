@@ -1,7 +1,6 @@
 import type { NextConfig } from 'next'
 import { env, getEnv, isTruthy } from './lib/core/config/env'
 import { isDev } from './lib/core/config/feature-flags'
-import { getSiteUrl } from './lib/branding'
 import {
   getChatEmbedCSPPolicy,
   getFormEmbedCSPPolicy,
@@ -353,12 +352,12 @@ const nextConfig: NextConfig = {
     redirects.push(
       {
         source: '/building/:path*',
-        destination: `${getSiteUrl()}/blog/:path*`,
+        destination: '/blog/:path*',
         permanent: true,
       },
       {
         source: '/studio/:path*',
-        destination: `${getSiteUrl()}/blog/:path*`,
+        destination: '/blog/:path*',
         permanent: true,
       }
     )
