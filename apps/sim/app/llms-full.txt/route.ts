@@ -1,19 +1,21 @@
 import { getBaseUrl } from '@/lib/core/utils/urls'
+import { getBrandConfig } from '@/ee/whitelabeling'
 
 export async function GET() {
+  const brandName = getBrandConfig().name
   const baseUrl = getBaseUrl()
 
-  const llmsFullContent = `# Sim — Build AI Agents & Run Your Agentic Workforce
+  const llmsFullContent = `# ${brandName} — Build AI Agents & Run Your Agentic Workforce
 
-> Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows.
+> ${brandName} is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows.
 
 ## Overview
 
-Sim lets teams create agents, workflows, knowledge bases, tables, and docs. Over 100,000 builders use Sim — from startups to Fortune 500 companies. Teams connect their tools and data, build agents that execute real workflows across systems, and manage them with full observability. SOC2 compliant.
+${brandName} lets teams create agents, workflows, knowledge bases, tables, and docs. Over 100,000 builders use ${brandName} — from startups to Fortune 500 companies. Teams connect their tools and data, build agents that execute real workflows across systems, and manage them with full observability. SOC2 compliant.
 
 ## Product Details
 
-- **Product Name**: Sim
+- **Product Name**: ${brandName}
 - **Category**: AI Agent Platform / Agentic Workflow Orchestration
 - **Deployment**: Cloud (SaaS) and Self-hosted options
 - **Pricing**: Free tier, Pro ($25/month, 6K credits), Max ($100/month, 25K credits), Team plans available, Enterprise (custom)
@@ -22,7 +24,7 @@ Sim lets teams create agents, workflows, knowledge bases, tables, and docs. Over
 ## Core Concepts
 
 ### Workspace
-A workspace is the top-level container in Sim. It holds workflows, data sources, credentials, and execution history. Users can create multiple workspaces for different projects or teams.
+A workspace is the top-level container in ${brandName}. It holds workflows, data sources, credentials, and execution history. Users can create multiple workspaces for different projects or teams.
 
 ### Workflow
 A workflow is a directed graph of blocks that defines an agentic process. Workflows can be triggered manually, on a schedule, or via webhooks. Each workflow has a unique ID and can be versioned.
@@ -54,7 +56,7 @@ An execution is a single run of a workflow. It includes:
 ## Capabilities
 
 ### LLM Orchestration
-Sim supports all major LLM providers:
+${brandName} supports all major LLM providers:
 - OpenAI (GPT-5.2, GPT-5.1, GPT-5, GPT-4o, GPT-4.1)
 - Anthropic (Claude Opus 4.6, Claude Opus 4.5, Claude Sonnet 4.5, Claude Haiku 4.5)
 - Google (Gemini Pro 3, Gemini Pro 3 Preview, Gemini 2.5 Pro, Gemini 2.5 Flash)
@@ -152,7 +154,6 @@ Built-in table creation and management:
 
 - **Website**: ${baseUrl}
 - **Discord**: https://discord.gg/Hr4UWYEcTT
-- **X/Twitter**: https://x.com/simdotai
 - **LinkedIn**: https://linkedin.com/company/simstudioai
 
 ## Support

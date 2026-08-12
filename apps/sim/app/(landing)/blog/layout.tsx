@@ -11,7 +11,6 @@ export default async function StudioLayout({ children }: { children: React.React
     name: 'Sim',
     url: getSiteUrl(),
     logo: `${getSiteUrl()}/logo/primary/small.png`,
-    sameAs: ['https://x.com/simdotai'],
   }
 
   const websiteJsonLd = {

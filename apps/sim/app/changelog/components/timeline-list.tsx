@@ -4,6 +4,7 @@ import React from 'react'
 import ReactMarkdown from 'react-markdown'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/emcn'
 import type { ChangelogEntry } from '@/app/changelog/components/changelog-content'
+import { CHANGELOG_REPO } from '@/app/changelog/constants'
 
 type Props = { initialEntries: ChangelogEntry[] }
 
@@ -59,12 +60,12 @@ export default function ChangelogList({ initialEntries }: Props) {
   const [done, setDone] = React.useState<boolean>(false)
 
   const loadMore = async () => {
-    if (loading || done) return
+    if (loading || done || !CHANGELOG_REPO) return
     setLoading(true)
     try {
       const nextPage = page + 1
       const res = await fetch(
-        `https://api.github.com/repos/simstudioai/sim/releases?per_page=10&page=${nextPage}`,
+        `https://api.github.com/repos/${CHANGELOG_REPO}/releases?per_page=10&page=${nextPage}`,
         { headers: { Accept: 'application/vnd.github+json' } }
       )
       const releases: any[] = await res.json()

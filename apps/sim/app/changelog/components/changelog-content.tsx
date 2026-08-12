@@ -1,6 +1,7 @@
 import { BookOpen, Github, Rss } from 'lucide-react'
 import Link from 'next/link'
 import ChangelogList from '@/app/changelog/components/timeline-list'
+import { CHANGELOG_REPO } from '@/app/changelog/constants'
 
 export interface ChangelogEntry {
   tag: string
@@ -21,8 +22,12 @@ export default async function ChangelogContent() {
   let entries: ChangelogEntry[] = []
 
   try {
+    if (!CHANGELOG_REPO) {
+      throw new Error('No changelog repository configured')
+    }
+
     const res = await fetch(
-      'https://api.github.com/repos/simstudioai/sim/releases?per_page=10&page=1',
+      `https://api.github.com/repos/${CHANGELOG_REPO}/releases?per_page=10&page=1`,
       {
         headers: { Accept: 'application/vnd.github+json' },
         next: { revalidate: 3600 },

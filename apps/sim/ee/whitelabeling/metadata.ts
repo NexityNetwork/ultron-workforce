@@ -10,8 +10,8 @@ export function generateBrandedMetadata(override: Partial<Metadata> = {}): Metad
   const brand = getBrandConfig()
 
   const defaultTitle = brand.name
-  const summaryFull = `Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows. Create agents, workflows, knowledge bases, tables, and docs. Trusted by over 100,000 builders — from startups to Fortune 500 companies. SOC2 compliant.`
-  const summaryShort = `Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows.`
+  const summaryFull = `${brand.name} is a platform to build AI agents and run an agentic workforce. Connect integrations and LLMs to deploy and orchestrate agentic workflows, and create agents, workflows, knowledge bases, tables, and docs.`
+  const summaryShort = `${brand.name} is a platform to build AI agents and run an agentic workforce, connecting integrations and LLMs to deploy and orchestrate agentic workflows.`
 
   return {
     title: {
@@ -81,8 +81,6 @@ export function generateBrandedMetadata(override: Partial<Metadata> = {}): Metad
       title: defaultTitle,
       description: summaryFull,
       images: [brand.logoUrl || '/logo/426-240/primary/small.png'],
-      creator: '@simdotai',
-      site: '@simdotai',
     },
     manifest: '/manifest.webmanifest',
     icons: {
