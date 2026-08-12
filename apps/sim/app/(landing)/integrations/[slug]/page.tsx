@@ -139,8 +139,14 @@ function buildFAQs(integration: Integration): FAQItem[] {
   return faqs
 }
 
-export async function generateStaticParams() {
-  return allIntegrations.map((i) => ({ slug: i.slug }))
+/**
+ * Prerendering deferred: these catalog pages are rendered on first request and
+ * then cached, rather than all being built up front. Building them together
+ * exhausted the build container's memory, and `dynamicParams` stays at its
+ * default so every slug still resolves.
+ */
+export async function generateStaticParams(): Promise<{ slug: string }[]> {
+  return []
 }
 
 export async function generateMetadata({

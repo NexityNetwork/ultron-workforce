@@ -3,15 +3,20 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/emcn'
 import { FAQ } from '@/lib/blog/faq'
-import { getAllPostMeta, getPostBySlug, getRelatedPosts } from '@/lib/blog/registry'
+import { getPostBySlug, getRelatedPosts } from '@/lib/blog/registry'
 import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildPostMetadata } from '@/lib/blog/seo'
 import { getBaseUrl } from '@/lib/core/utils/urls'
 import { BackLink } from '@/app/(landing)/blog/[slug]/back-link'
 import { ShareButton } from '@/app/(landing)/blog/[slug]/share-button'
 
-export async function generateStaticParams() {
-  const posts = await getAllPostMeta()
-  return posts.map((p) => ({ slug: p.slug }))
+/**
+ * Prerendering deferred: these catalog pages are rendered on first request and
+ * then cached, rather than all being built up front. Building them together
+ * exhausted the build container's memory, and `dynamicParams` stays at its
+ * default so every slug still resolves.
+ */
+export async function generateStaticParams(): Promise<{ slug: string }[]> {
+  return []
 }
 
 export async function generateMetadata({

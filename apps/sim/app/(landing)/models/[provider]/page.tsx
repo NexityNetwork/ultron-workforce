@@ -20,10 +20,14 @@ import {
 
 const baseUrl = getBaseUrl()
 
-export async function generateStaticParams() {
-  return MODEL_PROVIDERS_WITH_CATALOGS.map((provider) => ({
-    provider: provider.slug,
-  }))
+/**
+ * Prerendering deferred: these catalog pages are rendered on first request and
+ * then cached, rather than all being built up front. Building them together
+ * exhausted the build container's memory, and `dynamicParams` stays at its
+ * default so every slug still resolves.
+ */
+export async function generateStaticParams(): Promise<{ provider: string }[]> {
+  return []
 }
 
 export async function generateMetadata({

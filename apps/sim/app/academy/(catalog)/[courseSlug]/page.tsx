@@ -2,15 +2,21 @@ import { Clock, GraduationCap } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { COURSES, getCourse } from '@/lib/academy/content'
+import { getCourse } from '@/lib/academy/content'
 import { CourseProgress } from './components/course-progress'
 
 interface CourseDetailPageProps {
   params: Promise<{ courseSlug: string }>
 }
 
-export function generateStaticParams() {
-  return COURSES.map((course) => ({ courseSlug: course.slug }))
+/**
+ * Prerendering deferred: these catalog pages are rendered on first request and
+ * then cached, rather than all being built up front. Building them together
+ * exhausted the build container's memory, and `dynamicParams` stays at its
+ * default so every slug still resolves.
+ */
+export function generateStaticParams(): { courseSlug: string }[] {
+  return []
 }
 
 export async function generateMetadata({ params }: CourseDetailPageProps): Promise<Metadata> {

@@ -12,7 +12,6 @@ import {
   StatCard,
 } from '@/app/(landing)/models/components/model-primitives'
 import {
-  ALL_CATALOG_MODELS,
   buildModelCapabilityFacts,
   buildModelFaqs,
   formatPrice,
@@ -28,11 +27,14 @@ import { getSiteUrl } from '@/lib/branding'
 
 const baseUrl = getBaseUrl()
 
-export async function generateStaticParams() {
-  return ALL_CATALOG_MODELS.map((model) => ({
-    provider: model.providerSlug,
-    model: model.slug,
-  }))
+/**
+ * Prerendering deferred: these catalog pages are rendered on first request and
+ * then cached, rather than all being built up front. Building them together
+ * exhausted the build container's memory, and `dynamicParams` stays at its
+ * default so every slug still resolves.
+ */
+export async function generateStaticParams(): Promise<{ provider: string; model: string }[]> {
+  return []
 }
 
 export async function generateMetadata({
