@@ -4,6 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { GithubIcon } from '@/components/icons'
 import { useBrandConfig } from '@/ee/whitelabeling'
+import { getSiteUrl } from '@/lib/branding'
 
 interface ChatHeaderProps {
   chatConfig: {
@@ -48,27 +49,16 @@ export function ChatHeader({ chatConfig, starCount }: ChatHeaderProps) {
 
       {!brand.logoUrl && (
         <div className='flex items-center gap-4'>
-          <a
-            href='https://github.com/simstudioai/sim'
-            target='_blank'
-            rel='noopener noreferrer'
-            className='flex items-center gap-2 text-[var(--landing-text-muted)] text-md transition-colors hover:text-[var(--landing-text)]'
-            aria-label={`GitHub repository - ${starCount} stars`}
-          >
-            <GithubIcon className='h-[16px] w-[16px]' aria-hidden='true' />
-            <span aria-live='polite'>{starCount}</span>
-          </a>
-          {/* Only show Sim logo if no custom branding is set */}
 
           <Link
-            href='https://sim.ai'
+            href={getSiteUrl()}
             target='_blank'
             rel='noopener noreferrer'
-            aria-label='Sim home'
+            aria-label={`${brand.name} home`}
           >
             <Image
               src='/logo/sim-landing.svg'
-              alt='Sim'
+              alt={brand.name}
               width={71}
               height={22}
               className='h-[22px] w-auto'

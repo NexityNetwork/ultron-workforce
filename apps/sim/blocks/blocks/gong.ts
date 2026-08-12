@@ -9,7 +9,6 @@ export const GongBlock: BlockConfig<GongResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Gong into your workflow. Access call recordings, transcripts, user data, activity stats, scorecards, trackers, library content, coaching metrics, and more via the Gong API.',
-  docsLink: 'https://docs.sim.ai/tools/gong',
   category: 'tools',
   integrationType: IntegrationType.SalesIntelligence,
   tags: ['meeting', 'sales-engagement', 'speech-to-text'],

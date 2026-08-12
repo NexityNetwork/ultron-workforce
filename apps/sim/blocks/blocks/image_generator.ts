@@ -9,7 +9,6 @@ export const ImageGeneratorBlock: BlockConfig<DalleResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Image Generator into the workflow. Can generate images using DALL-E 3 or GPT Image.',
-  docsLink: 'https://docs.sim.ai/tools/image_generator',
   category: 'tools',
   integrationType: IntegrationType.AI,
   tags: ['image-generation', 'llm'],

@@ -10,7 +10,6 @@ export const ExaBlock: BlockConfig<ExaResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Exa into the workflow. Can search, get contents, find similar links, answer a question, and perform research.',
-  docsLink: 'https://docs.sim.ai/tools/exa',
   category: 'tools',
   integrationType: IntegrationType.Search,
   tags: ['web-scraping', 'enrichment'],

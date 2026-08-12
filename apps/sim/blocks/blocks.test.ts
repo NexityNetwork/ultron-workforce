@@ -526,12 +526,12 @@ describe.concurrent('Blocks Module', () => {
       expect(functionBlock?.hideFromToolbar).toBeUndefined()
     })
 
-    it('should handle blocks with docsLink', () => {
+    it('should leave docsLink unset so no block points at a third-party docs site', () => {
       const functionBlock = getBlock('function')
-      expect(functionBlock?.docsLink).toBe('https://docs.sim.ai/blocks/function')
+      expect(functionBlock?.docsLink).toBeUndefined()
 
       const apiBlock = getBlock('api')
-      expect(apiBlock?.docsLink).toBe('https://docs.sim.ai/blocks/api')
+      expect(apiBlock?.docsLink).toBeUndefined()
     })
   })
 

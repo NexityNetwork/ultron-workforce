@@ -81,14 +81,6 @@ export function FooterCTA() {
       </div>
 
       <div className='mt-8 flex gap-2'>
-        <a
-          href='https://docs.sim.ai'
-          target='_blank'
-          rel='noopener noreferrer'
-          className={`${CTA_BUTTON} border-[var(--landing-border-subtle)] text-[var(--landing-text-dark)] transition-colors hover:bg-[var(--landing-bg-skeleton)]`}
-        >
-          Docs
-        </a>
         <Link
           href='/signup'
           className={`${CTA_BUTTON} gap-2 border-[var(--landing-bg)] bg-[var(--landing-bg)] text-white transition-colors hover:border-[var(--landing-bg-elevated)] hover:bg-[var(--landing-bg-elevated)]`}

@@ -30,6 +30,7 @@ import { useWorkflowStore } from '@/stores/workflows/workflow/store'
 import { EmbedCodeGenerator } from './components/embed-code-generator'
 import { FormBuilder } from './components/form-builder'
 import { useIdentifierValidation } from './hooks/use-identifier-validation'
+import { getSiteUrl } from '@/lib/branding'
 
 const logger = createLogger('FormDeploy')
 
@@ -134,7 +135,7 @@ export function FormDeploy({
         setFormUrl(
           isDev
             ? `http://localhost:3000/form/${existingForm.identifier}`
-            : `https://sim.ai/form/${existingForm.identifier}`
+            : `${getSiteUrl()}/form/${existingForm.identifier}`
         )
       }
     } else if (!isLoading) {

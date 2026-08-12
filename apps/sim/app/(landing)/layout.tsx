@@ -1,7 +1,8 @@
 import type { Metadata } from 'next'
+import { getSiteUrl } from '@/lib/branding'
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://sim.ai'),
+  metadataBase: new URL(getSiteUrl()),
   manifest: '/manifest.webmanifest',
   icons: {
     icon: [{ url: '/icon.svg', type: 'image/svg+xml', sizes: 'any' }],

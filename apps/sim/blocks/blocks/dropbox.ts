@@ -12,7 +12,6 @@ export const DropboxBlock: BlockConfig<DropboxResponse> = {
   authMode: AuthMode.OAuth,
   longDescription:
     'Integrate Dropbox into your workflow for file management, sharing, and collaboration. Upload files, download content, create folders, manage shared links, and more.',
-  docsLink: 'https://docs.sim.ai/tools/dropbox',
   category: 'tools',
   integrationType: IntegrationType.FileStorage,
   tags: ['cloud', 'document-processing'],

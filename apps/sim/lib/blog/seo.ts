@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import type { BlogMeta } from '@/lib/blog/schema'
+import { getSiteUrl } from '@/lib/branding'
 
 export function buildPostMetadata(post: BlogMeta): Metadata {
   const base = new URL(post.canonical)
@@ -82,7 +83,7 @@ export function buildArticleJsonLd(post: BlogMeta) {
       name: 'Sim',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://sim.ai/logo/primary/medium.png',
+        url: `${getSiteUrl()}/logo/primary/medium.png`,
       },
     },
     mainEntityOfPage: {
@@ -107,8 +108,8 @@ export function buildBreadcrumbJsonLd(post: BlogMeta) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://sim.ai' },
-      { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://sim.ai/blog' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: getSiteUrl() },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: `${getSiteUrl()}/blog` },
       { '@type': 'ListItem', position: 3, name: post.title, item: post.canonical },
     ],
   }
@@ -132,7 +133,7 @@ export function buildBlogJsonLd() {
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: 'Sim Blog',
-    url: 'https://sim.ai/blog',
+    url: `${getSiteUrl()}/blog`,
     description: 'Announcements, insights, and guides for building AI agent workflows.',
   }
 }

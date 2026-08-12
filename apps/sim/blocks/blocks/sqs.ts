@@ -8,7 +8,6 @@ export const SQSBlock: BlockConfig<SqsResponse> = {
   name: 'Amazon SQS',
   description: 'Connect to Amazon SQS',
   longDescription: 'Integrate Amazon SQS into the workflow. Can send messages to SQS queues.',
-  docsLink: 'https://docs.sim.ai/tools/sqs',
   category: 'tools',
   integrationType: IntegrationType.DeveloperTools,
   tags: ['cloud', 'messaging', 'automation'],

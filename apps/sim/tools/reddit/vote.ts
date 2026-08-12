@@ -44,7 +44,7 @@ export const voteTool: ToolConfig<RedditVoteParams, RedditWriteResponse> = {
 
       return {
         Authorization: `Bearer ${params.accessToken}`,
-        'User-Agent': 'sim-studio/1.0 (https://github.com/simstudioai/sim)',
+        'User-Agent': 'workflow-agent/1.0',
         'Content-Type': 'application/x-www-form-urlencoded',
       }
     },

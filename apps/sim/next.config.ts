@@ -1,6 +1,7 @@
 import type { NextConfig } from 'next'
 import { env, getEnv, isTruthy } from './lib/core/config/env'
 import { isDev } from './lib/core/config/feature-flags'
+import { getSiteUrl } from './lib/branding'
 import {
   getChatEmbedCSPPolicy,
   getFormEmbedCSPPolicy,
@@ -348,45 +349,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     const redirects = []
 
-    // Social link redirects (used in emails to avoid spam filter issues)
-    redirects.push(
-      {
-        source: '/discord',
-        destination: 'https://discord.gg/Hr4UWYEcTT',
-        permanent: false,
-      },
-      {
-        source: '/x',
-        destination: 'https://x.com/simdotai',
-        permanent: false,
-      },
-      {
-        source: '/github',
-        destination: 'https://github.com/simstudioai/sim',
-        permanent: false,
-      },
-      {
-        source: '/team',
-        destination: 'https://cal.com/emirkarabeg/sim-team',
-        permanent: false,
-      },
-      {
-        source: '/careers',
-        destination: 'https://jobs.ashbyhq.com/sim',
-        permanent: true,
-      }
-    )
-
     // Redirect /building and /studio to /blog (legacy URL support)
     redirects.push(
       {
         source: '/building/:path*',
-        destination: 'https://sim.ai/blog/:path*',
+        destination: `${getSiteUrl()}/blog/:path*`,
         permanent: true,
       },
       {
         source: '/studio/:path*',
-        destination: 'https://sim.ai/blog/:path*',
+        destination: `${getSiteUrl()}/blog/:path*`,
         permanent: true,
       }
     )
@@ -412,10 +384,6 @@ const nextConfig: NextConfig = {
       {
         source: '/favicon.ico',
         destination: '/icon.svg',
-      },
-      {
-        source: '/r/:shortCode',
-        destination: 'https://go.trybeluga.ai/:shortCode',
       },
     ]
   },

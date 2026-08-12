@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { getBaseUrl } from '@/lib/core/utils/urls'
 import { getBrandConfig } from '@/ee/whitelabeling/branding'
+import { getSiteUrl } from '@/lib/branding'
 
 /**
  * Generate dynamic metadata based on brand configuration
@@ -146,7 +147,7 @@ export function generateStructuredData() {
     creator: {
       '@type': 'Organization',
       name: 'Sim',
-      url: 'https://sim.ai',
+      url: getSiteUrl(),
     },
     featureList: [
       'AI Agent Creation',

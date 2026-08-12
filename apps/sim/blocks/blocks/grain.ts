@@ -15,7 +15,6 @@ export const GrainBlock: BlockConfig = {
   category: 'tools',
   integrationType: IntegrationType.Media,
   tags: ['meeting', 'note-taking'],
-  docsLink: 'https://docs.sim.ai/tools/grain',
   icon: GrainIcon,
   bgColor: '#F6FAF9',
   subBlocks: [

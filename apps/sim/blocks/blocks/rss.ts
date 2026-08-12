@@ -15,7 +15,6 @@ export const RssBlock: BlockConfig = {
   bgColor: '#F97316',
   icon: RssIcon,
   triggerAllowed: true,
-  docsLink: 'https://docs.sim.ai/triggers/rss',
 
   subBlocks: [...getTrigger('rss_poller').subBlocks],
 

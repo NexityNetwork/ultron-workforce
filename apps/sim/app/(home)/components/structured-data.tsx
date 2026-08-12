@@ -1,3 +1,5 @@
+import { getSiteUrl } from '@/lib/branding'
+import { getBrandConfig } from '@/ee/whitelabeling'
 /**
  * JSON-LD structured data for the landing page.
  *
@@ -23,28 +25,21 @@ export default function StructuredData() {
     '@graph': [
       {
         '@type': 'Organization',
-        '@id': 'https://sim.ai/#organization',
-        name: 'Sim',
-        alternateName: 'Sim Studio',
+        '@id': `${getSiteUrl()}/#organization`,
+        name: getBrandConfig().name,
         description:
-          'Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows.',
-        url: 'https://sim.ai',
+          `${getBrandConfig().name} is a platform to build AI agents and run an agentic workforce, connecting integrations and LLMs to deploy and orchestrate agentic workflows.`,
+        url: getSiteUrl(),
         logo: {
           '@type': 'ImageObject',
-          '@id': 'https://sim.ai/#logo',
-          url: 'https://sim.ai/logo/b%26w/text/b%26w.svg',
-          contentUrl: 'https://sim.ai/logo/b%26w/text/b%26w.svg',
+          '@id': `${getSiteUrl()}/#logo`,
+          url: `${getSiteUrl()}/logo/b%26w/text/b%26w.svg`,
+          contentUrl: `${getSiteUrl()}/logo/b%26w/text/b%26w.svg`,
           width: 49.78314,
           height: 24.276,
-          caption: 'Sim Logo',
+          caption: `${getBrandConfig().name} Logo`,
         },
-        image: { '@id': 'https://sim.ai/#logo' },
-        sameAs: [
-          'https://x.com/simdotai',
-          'https://github.com/simstudioai/sim',
-          'https://www.linkedin.com/company/simstudioai/',
-          'https://discord.gg/Hr4UWYEcTT',
-        ],
+        image: { '@id': `${getSiteUrl()}/#logo` },
         contactPoint: {
           '@type': 'ContactPoint',
           contactType: 'customer support',
@@ -53,44 +48,44 @@ export default function StructuredData() {
       },
       {
         '@type': 'WebSite',
-        '@id': 'https://sim.ai/#website',
-        url: 'https://sim.ai',
+        '@id': `${getSiteUrl()}/#website`,
+        url: getSiteUrl(),
         name: 'Sim — Build AI Agents & Run Your Agentic Workforce',
         description:
           'Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows. Join 100,000+ builders.',
-        publisher: { '@id': 'https://sim.ai/#organization' },
+        publisher: { '@id': `${getSiteUrl()}/#organization` },
         inLanguage: 'en-US',
       },
       {
         '@type': 'WebPage',
-        '@id': 'https://sim.ai/#webpage',
-        url: 'https://sim.ai',
+        '@id': `${getSiteUrl()}/#webpage`,
+        url: getSiteUrl(),
         name: 'Sim — Build AI Agents & Run Your Agentic Workforce',
-        isPartOf: { '@id': 'https://sim.ai/#website' },
-        about: { '@id': 'https://sim.ai/#software' },
+        isPartOf: { '@id': `${getSiteUrl()}/#website` },
+        about: { '@id': `${getSiteUrl()}/#software` },
         datePublished: '2024-01-01T00:00:00+00:00',
         dateModified: new Date().toISOString(),
         description:
           'Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows. Create agents, workflows, knowledge bases, tables, and docs.',
-        breadcrumb: { '@id': 'https://sim.ai/#breadcrumb' },
+        breadcrumb: { '@id': `${getSiteUrl()}/#breadcrumb` },
         inLanguage: 'en-US',
         speakable: {
           '@type': 'SpeakableSpecification',
           cssSelector: ['#hero-heading', '[id="hero"] p'],
         },
-        potentialAction: [{ '@type': 'ReadAction', target: ['https://sim.ai'] }],
+        potentialAction: [{ '@type': 'ReadAction', target: [getSiteUrl()] }],
       },
       {
         '@type': 'BreadcrumbList',
-        '@id': 'https://sim.ai/#breadcrumb',
+        '@id': `${getSiteUrl()}/#breadcrumb`,
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://sim.ai' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: getSiteUrl() },
         ],
       },
       {
         '@type': 'WebApplication',
-        '@id': 'https://sim.ai/#software',
-        url: 'https://sim.ai',
+        '@id': `${getSiteUrl()}/#software`,
+        url: getSiteUrl(),
         name: 'Sim — Build AI Agents & Run Your Agentic Workforce',
         description:
           'Sim is the open-source platform to build AI agents and run your agentic workforce. Connect 1,000+ integrations and LLMs to deploy and orchestrate agentic workflows. Create agents, workflows, knowledge bases, tables, and docs. Trusted by over 100,000 builders. SOC2 compliant.',
@@ -172,7 +167,7 @@ export default function StructuredData() {
       },
       {
         '@type': 'FAQPage',
-        '@id': 'https://sim.ai/#faq',
+        '@id': `${getSiteUrl()}/#faq`,
         mainEntity: [
           {
             '@type': 'Question',

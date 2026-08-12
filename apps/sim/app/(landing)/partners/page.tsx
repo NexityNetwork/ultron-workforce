@@ -4,12 +4,13 @@ import { martianMono } from '@/app/_styles/fonts/martian-mono/martian-mono'
 import { season } from '@/app/_styles/fonts/season/season'
 import Footer from '@/app/(home)/components/footer/footer'
 import Navbar from '@/app/(home)/components/navbar/navbar'
+import { getSiteUrl } from '@/lib/branding'
 
 export const metadata: Metadata = {
   title: 'Partner Program',
   description:
     'Join the Sim partner program. Build, deploy, and sell AI workflow solutions. Earn your certification through Sim Academy.',
-  metadataBase: new URL('https://sim.ai'),
+  metadataBase: new URL(getSiteUrl()),
   openGraph: {
     title: 'Partner Program | Sim',
     description: 'Join the Sim partner program.',

@@ -24,6 +24,7 @@ import {
   getProviderBySlug,
   getRelatedModels,
 } from '@/app/(landing)/models/utils'
+import { getSiteUrl } from '@/lib/branding'
 
 const baseUrl = getBaseUrl()
 
@@ -211,7 +212,7 @@ export default async function ModelPage({
               Explore {provider.name} models
             </Link>
             <a
-              href='https://sim.ai'
+              href='${getSiteUrl()}'
               className='inline-flex h-[34px] items-center rounded-[6px] border border-[var(--white)] bg-[var(--white)] px-3 font-[430] text-[14px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
             >
               Build with this model

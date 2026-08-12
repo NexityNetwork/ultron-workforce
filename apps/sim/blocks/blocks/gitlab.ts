@@ -11,7 +11,6 @@ export const GitLabBlock: BlockConfig<GitLabResponse> = {
   triggerAllowed: false,
   longDescription:
     'Integrate GitLab into the workflow. Can manage projects, issues, merge requests, pipelines, and add comments. Supports all core GitLab DevOps operations.',
-  docsLink: 'https://docs.sim.ai/tools/gitlab',
   category: 'tools',
   integrationType: IntegrationType.DeveloperTools,
   tags: ['version-control', 'ci-cd'],

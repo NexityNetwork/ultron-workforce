@@ -10,7 +10,6 @@ export const IncidentioBlock: BlockConfig<IncidentioResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate incident.io into the workflow. Manage incidents, actions, follow-ups, workflows, schedules, escalations, custom fields, and more.',
-  docsLink: 'https://docs.sim.ai/tools/incidentio',
   category: 'tools',
   integrationType: IntegrationType.DeveloperTools,
   tags: ['incident-management', 'monitoring'],

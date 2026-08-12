@@ -12,6 +12,7 @@ import {
   TOTAL_MODEL_PROVIDERS,
   TOTAL_MODELS,
 } from '@/app/(landing)/models/utils'
+import { getSiteUrl } from '@/lib/branding'
 
 const baseUrl = getBaseUrl()
 
@@ -201,7 +202,7 @@ export default function ModelsPage() {
 
           <div className='mt-8 flex flex-wrap gap-3'>
             <a
-              href='https://sim.ai'
+              href={getSiteUrl()}
               className='inline-flex h-[34px] items-center rounded-[6px] border border-[var(--white)] bg-[var(--white)] px-3 font-[430] text-[14px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
             >
               Start building free

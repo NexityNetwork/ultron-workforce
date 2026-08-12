@@ -28,7 +28,6 @@ export const VisionBlock: BlockConfig<VisionResponse> = {
   hideFromToolbar: true,
   authMode: AuthMode.ApiKey,
   longDescription: 'Integrate Vision into the workflow. Can analyze images with vision models.',
-  docsLink: 'https://docs.sim.ai/tools/vision',
   category: 'tools',
   integrationType: IntegrationType.AI,
   tags: ['llm', 'document-processing', 'ocr'],

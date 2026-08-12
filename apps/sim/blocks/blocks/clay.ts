@@ -8,7 +8,6 @@ export const ClayBlock: BlockConfig<ClayPopulateResponse> = {
   description: 'Populate Clay workbook',
   authMode: AuthMode.ApiKey,
   longDescription: 'Integrate Clay into the workflow. Can populate a table with data.',
-  docsLink: 'https://docs.sim.ai/tools/clay',
   category: 'tools',
   integrationType: IntegrationType.SalesIntelligence,
   tags: ['enrichment', 'sales-engagement', 'data-analytics'],

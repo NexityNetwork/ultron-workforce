@@ -2,6 +2,7 @@
 
 import Image from 'next/image'
 import { useBrandConfig } from '@/ee/whitelabeling'
+import { getSiteUrl } from '@/lib/branding'
 
 export function PoweredBySim() {
   const brandConfig = useBrandConfig()
@@ -13,19 +14,24 @@ export function PoweredBySim() {
       }
     >
       <a
-        href='https://sim.ai'
+        href={getSiteUrl()}
         target='_blank'
         rel='noopener noreferrer'
         className='inline-flex items-center gap-1.5 transition hover:opacity-80'
       >
         <span>Powered by</span>
-        <Image
-          src='/logo/b&w/text/small.png'
-          alt='Sim'
-          width={30}
-          height={15}
-          className='h-[14px] w-auto'
-        />
+        {brandConfig.logoUrl ? (
+          <Image
+            src={brandConfig.logoUrl}
+            alt={brandConfig.name}
+            width={30}
+            height={15}
+            className='h-[14px] w-auto object-contain'
+            unoptimized
+          />
+        ) : (
+          <span className='font-medium'>{brandConfig.name}</span>
+        )}
       </a>
     </div>
   )

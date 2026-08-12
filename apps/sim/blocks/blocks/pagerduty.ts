@@ -7,7 +7,6 @@ export const PagerDutyBlock: BlockConfig = {
   description: 'Manage incidents and on-call schedules with PagerDuty',
   longDescription:
     'Integrate PagerDuty into your workflow to list, create, and update incidents, add notes, list services, and check on-call schedules.',
-  docsLink: 'https://docs.sim.ai/tools/pagerduty',
   category: 'tools',
   integrationType: IntegrationType.DeveloperTools,
   tags: ['incident-management', 'monitoring'],

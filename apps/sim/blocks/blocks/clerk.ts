@@ -9,7 +9,6 @@ export const ClerkBlock: BlockConfig<ClerkResponse> = {
   description: 'Manage users, organizations, and sessions in Clerk',
   longDescription:
     'Integrate Clerk authentication and user management into your workflow. Create, update, delete, and list users. Manage organizations and their memberships. Monitor and control user sessions.',
-  docsLink: 'https://docs.sim.ai/tools/clerk',
   category: 'tools',
   integrationType: IntegrationType.Security,
   tags: ['identity', 'automation'],

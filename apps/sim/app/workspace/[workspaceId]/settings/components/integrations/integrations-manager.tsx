@@ -54,6 +54,7 @@ import {
 } from '@/hooks/queries/oauth/oauth-connections'
 import { useWorkspacePermissionsQuery } from '@/hooks/queries/workspace'
 import { useOAuthReturnRouter } from '@/hooks/use-oauth-return'
+import { useBrandConfig } from '@/ee/whitelabeling'
 
 const logger = createLogger('IntegrationsManager')
 
@@ -63,6 +64,7 @@ const roleOptions = [
 ] as const
 
 export function IntegrationsManager() {
+  const brand = useBrandConfig()
   const params = useParams()
   const workspaceId = (params?.workspaceId as string) || ''
 
@@ -992,14 +994,16 @@ export function IntegrationsManager() {
                     <p className='text-[12px] text-[var(--text-tertiary)]'>
                       {selectedOAuthService?.description || 'Paste or upload the JSON key file'}
                     </p>
-                    <a
-                      href='https://docs.sim.ai/credentials/google-service-account'
-                      target='_blank'
-                      rel='noopener noreferrer'
-                      className='text-[12px] text-[var(--accent)] hover:underline'
-                    >
-                      View setup guide
-                    </a>
+                    {brand.documentationUrl && (
+                      <a
+                        href={`${brand.documentationUrl}/credentials/google-service-account`}
+                        target='_blank'
+                        rel='noopener noreferrer'
+                        className='text-[12px] text-[var(--accent)] hover:underline'
+                      >
+                        View setup guide
+                      </a>
+                    )}
                   </div>
                 </div>
 

@@ -1,12 +1,13 @@
 import { NextResponse } from 'next/server'
 import { getAllPostMeta } from '@/lib/blog/registry'
+import { getSiteUrl } from '@/lib/branding'
 
 export const revalidate = 3600
 
 export async function GET() {
   const posts = await getAllPostMeta()
   const items = posts.slice(0, 50)
-  const site = 'https://sim.ai'
+  const site = getSiteUrl()
 
   const xml = `<?xml version="1.0" encoding="UTF-8" ?>
 <rss version="2.0">

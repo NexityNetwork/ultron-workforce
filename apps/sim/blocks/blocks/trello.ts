@@ -19,7 +19,6 @@ export const TrelloBlock: BlockConfig<ToolResponse> = {
   authMode: AuthMode.OAuth,
   longDescription:
     'Integrate with Trello to manage boards and cards. List boards, list cards, create cards, update cards, get actions, and add comments.',
-  docsLink: 'https://docs.sim.ai/tools/trello',
   category: 'tools',
   integrationType: IntegrationType.Productivity,
   tags: ['project-management', 'ticketing'],

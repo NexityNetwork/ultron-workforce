@@ -31,7 +31,7 @@ const config = {
    * Change this if you want to send telemetry to your own collector
    * Supports any OTLP-compatible backend (Jaeger, Grafana Tempo, etc.)
    */
-  endpoint: env.TELEMETRY_ENDPOINT || 'https://telemetry.simstudio.ai/v1/traces',
+  endpoint: env.TELEMETRY_ENDPOINT,
 
   /**
    * Service name used to identify this instance

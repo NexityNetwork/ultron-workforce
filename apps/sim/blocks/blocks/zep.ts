@@ -14,7 +14,6 @@ export const ZepBlock: BlockConfig<ZepResponse> = {
   category: 'tools',
   integrationType: IntegrationType.AI,
   tags: ['llm', 'knowledge-base', 'agentic'],
-  docsLink: 'https://docs.sim.ai/tools/zep',
   subBlocks: [
     {
       id: 'operation',

@@ -17,7 +17,6 @@ export const VariablesBlock: BlockConfig = {
   `,
   icon: VariableIcon,
   category: 'blocks',
-  docsLink: 'https://docs.sim.ai/blocks/variables',
   subBlocks: [
     {
       id: 'variables',

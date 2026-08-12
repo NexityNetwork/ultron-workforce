@@ -151,9 +151,6 @@ Built-in table creation and management:
 ## Links
 
 - **Website**: ${baseUrl}
-- **Documentation**: https://docs.sim.ai
-- **API Reference**: https://docs.sim.ai/api
-- **GitHub**: https://github.com/simstudioai/sim
 - **Discord**: https://discord.gg/Hr4UWYEcTT
 - **X/Twitter**: https://x.com/simdotai
 - **LinkedIn**: https://linkedin.com/company/simstudioai
@@ -162,7 +159,6 @@ Built-in table creation and management:
 
 - **Email**: help@sim.ai
 - **Security Issues**: security@sim.ai
-- **Documentation**: https://docs.sim.ai
 - **Community Discord**: https://discord.gg/Hr4UWYEcTT
 
 ## Legal

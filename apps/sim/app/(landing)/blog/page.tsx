@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { getAllPostMeta } from '@/lib/blog/registry'
 import { PostGrid } from '@/app/(landing)/blog/post-grid'
+import { getSiteUrl } from '@/lib/branding'
 
 export const metadata: Metadata = {
   title: 'Blog',
@@ -40,7 +41,7 @@ export default async function BlogIndex({
     '@context': 'https://schema.org',
     '@type': 'Blog',
     name: 'Sim Blog',
-    url: 'https://sim.ai/blog',
+    url: `${getSiteUrl()}/blog`,
     description: 'Announcements, insights, and guides for building AI agent workflows.',
   }
 

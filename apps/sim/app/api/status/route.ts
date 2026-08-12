@@ -1,5 +1,6 @@
 import { createLogger } from '@sim/logger'
 import { NextResponse } from 'next/server'
+import { env } from '@/lib/core/config/env'
 import type { IncidentIOWidgetResponse, StatusResponse, StatusType } from '@/app/api/status/types'
 
 const logger = createLogger('StatusAPI')
@@ -43,7 +44,20 @@ export async function GET() {
       })
     }
 
-    const response = await fetch('https://status.sim.ai/api/v1/summary', {
+    const statusPageUrl = env.STATUS_PAGE_URL
+    if (!statusPageUrl) {
+      return NextResponse.json(
+        {
+          status: 'operational',
+          message: 'All Systems Operational',
+          url: '',
+          lastUpdated: new Date().toISOString(),
+        } satisfies StatusResponse,
+        { headers: { 'Cache-Control': 'public, max-age=60, s-maxage=60' } }
+      )
+    }
+
+    const response = await fetch(`${statusPageUrl}/api/v1/summary`, {
       method: 'GET',
       headers: {
         'Content-Type': 'application/json',
@@ -62,7 +76,7 @@ export async function GET() {
     const statusResponse: StatusResponse = {
       status,
       message,
-      url: data.page_url || 'https://status.sim.ai',
+      url: data.page_url || statusPageUrl,
       lastUpdated: new Date().toISOString(),
     }
 
@@ -83,7 +97,7 @@ export async function GET() {
     const errorResponse: StatusResponse = {
       status: 'error',
       message: 'Status Unknown',
-      url: 'https://status.sim.ai',
+      url: '',
       lastUpdated: new Date().toISOString(),
     }
 

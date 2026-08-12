@@ -15,7 +15,6 @@ export const FirefliesBlock: BlockConfig<FirefliesResponse> = {
   triggerAllowed: true,
   longDescription:
     'Integrate Fireflies.ai into the workflow. Manage meeting transcripts, add bot to live meetings, create soundbites, and more. Can also trigger workflows when transcriptions complete.',
-  docsLink: 'https://docs.sim.ai/tools/fireflies',
   category: 'tools',
   integrationType: IntegrationType.Media,
   tags: ['meeting', 'speech-to-text', 'note-taking'],

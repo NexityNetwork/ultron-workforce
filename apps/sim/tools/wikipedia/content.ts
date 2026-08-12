@@ -4,6 +4,7 @@ import type {
   WikipediaPageContentResponse,
 } from '@/tools/wikipedia/types'
 import { WIKIPEDIA_PAGE_CONTENT_OUTPUT_PROPERTIES } from '@/tools/wikipedia/types'
+import { getSiteUrl } from '@/lib/branding'
 
 export const pageContentTool: ToolConfig<WikipediaPageContentParams, WikipediaPageContentResponse> =
   {
@@ -28,7 +29,7 @@ export const pageContentTool: ToolConfig<WikipediaPageContentParams, WikipediaPa
       },
       method: 'GET',
       headers: () => ({
-        'User-Agent': 'Sim/1.0 (https://sim.ai)',
+        'User-Agent': `Workflow-Agent/1.0 (${getSiteUrl()})`,
         Accept:
           'text/html; charset=utf-8; profile="https://www.mediawiki.org/wiki/Specs/HTML/2.1.0"',
       }),

@@ -13,7 +13,6 @@ export const SupabaseBlock: BlockConfig<SupabaseResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Supabase into the workflow. Supports database operations (query, insert, update, delete, upsert), full-text search, RPC functions, row counting, vector search, and complete storage management (upload, download, list, move, copy, delete files and buckets).',
-  docsLink: 'https://docs.sim.ai/tools/supabase',
   category: 'tools',
   integrationType: IntegrationType.Databases,
   tags: ['cloud', 'data-warehouse', 'vector-search'],

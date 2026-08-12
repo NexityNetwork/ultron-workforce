@@ -4,32 +4,27 @@ import { useCallback, useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
-import { GithubOutlineIcon } from '@/components/icons'
 import { useSession } from '@/lib/auth/auth-client'
 import { cn } from '@/lib/core/utils/cn'
 import {
   BlogDropdown,
   type NavBlogPost,
 } from '@/app/(home)/components/navbar/components/blog-dropdown'
-import { DocsDropdown } from '@/app/(home)/components/navbar/components/docs-dropdown'
-import { GitHubStars } from '@/app/(home)/components/navbar/components/github-stars'
 import { getBrandConfig } from '@/ee/whitelabeling'
 
-type DropdownId = 'docs' | 'blog' | null
+type DropdownId = 'blog' | null
 
 interface NavLink {
   label: string
   href: string
   external?: boolean
   icon?: 'chevron'
-  dropdown?: 'docs' | 'blog'
+  dropdown?: 'blog'
 }
 
 const NAV_LINKS: NavLink[] = [
-  { label: 'Docs', href: 'https://docs.sim.ai', external: true, icon: 'chevron', dropdown: 'docs' },
   { label: 'Blog', href: '/blog', icon: 'chevron', dropdown: 'blog' },
   { label: 'Pricing', href: '/#pricing' },
-  { label: 'Enterprise', href: 'https://form.typeform.com/to/jqCO12pF', external: true },
 ]
 
 const LOGO_CELL = 'flex items-center pl-5 lg:pl-20 pr-5'
@@ -181,7 +176,6 @@ export default function Navbar({ logoOnly = false, blogPosts = [] }: NavbarProps
                         transition: 'opacity 200ms ease, transform 200ms ease',
                       }}
                     >
-                      {dropdown === 'docs' && <DocsDropdown />}
                       {dropdown === 'blog' && <BlogDropdown posts={blogPosts} />}
                     </div>
                   </li>
@@ -209,16 +203,6 @@ export default function Navbar({ logoOnly = false, blogPosts = [] }: NavbarProps
                 </li>
               )
             })}
-            <li
-              className={cn(
-                'flex transition-opacity duration-200',
-                anyHighlighted && hoveredLink !== 'github' && 'opacity-60'
-              )}
-              onMouseEnter={() => setHoveredLink('github')}
-              onMouseLeave={() => setHoveredLink(null)}
-            >
-              <GitHubStars />
-            </li>
           </ul>
 
           <div className='hidden flex-1 lg:block' />
@@ -304,18 +288,6 @@ export default function Navbar({ logoOnly = false, blogPosts = [] }: NavbarProps
                   </li>
                 )
               })}
-              <li className='border-[var(--landing-border)] border-b'>
-                <a
-                  href='https://github.com/simstudioai/sim'
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='flex items-center gap-2 px-5 py-3.5 text-[var(--landing-text)] transition-colors active:bg-[var(--landing-bg-elevated)]'
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  <GithubOutlineIcon className='h-[14px] w-[14px]' />
-                  GitHub
-                </a>
-              </li>
             </ul>
 
             <div

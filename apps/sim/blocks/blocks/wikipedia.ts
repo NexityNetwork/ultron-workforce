@@ -9,7 +9,6 @@ export const WikipediaBlock: BlockConfig<WikipediaResponse> = {
   description: 'Search and retrieve content from Wikipedia',
   longDescription:
     'Integrate Wikipedia into the workflow. Can get page summary, search pages, get page content, and get random page.',
-  docsLink: 'https://docs.sim.ai/tools/wikipedia',
   category: 'tools',
   integrationType: IntegrationType.Search,
   tags: ['knowledge-base', 'web-scraping'],

@@ -10,7 +10,6 @@ export const SentryBlock: BlockConfig<SentryResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Sentry into the workflow. Monitor issues, manage projects, track events, and coordinate releases across your applications.',
-  docsLink: 'https://docs.sim.ai/tools/sentry',
   category: 'tools',
   integrationType: IntegrationType.DeveloperTools,
   tags: ['error-tracking', 'monitoring'],

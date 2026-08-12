@@ -12,7 +12,6 @@ export const MicrosoftDataverseBlock: BlockConfig<DataverseResponse> = {
   authMode: AuthMode.OAuth,
   longDescription:
     'Integrate Microsoft Dataverse into your workflow. Create, read, update, delete, upsert, associate, query, search, and execute actions and functions against Dataverse tables using the Web API. Supports bulk operations, FetchXML, file uploads, and relevance search. Works with Dynamics 365, Power Platform, and custom Dataverse environments.',
-  docsLink: 'https://docs.sim.ai/tools/microsoft_dataverse',
   category: 'tools',
   integrationType: IntegrationType.Databases,
   tags: ['microsoft-365', 'data-warehouse', 'cloud'],

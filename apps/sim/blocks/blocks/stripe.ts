@@ -11,7 +11,6 @@ export const StripeBlock: BlockConfig<StripeResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrates Stripe into the workflow. Manage payment intents, customers, subscriptions, invoices, charges, products, prices, and events. Can be used in trigger mode to trigger a workflow when a Stripe event occurs.',
-  docsLink: 'https://docs.sim.ai/tools/stripe',
   category: 'tools',
   integrationType: IntegrationType.Ecommerce,
   tags: ['payments', 'subscriptions', 'webhooks'],

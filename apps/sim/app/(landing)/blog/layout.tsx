@@ -1,6 +1,7 @@
 import { getNavBlogPosts } from '@/lib/blog/registry'
 import Footer from '@/app/(home)/components/footer/footer'
 import Navbar from '@/app/(home)/components/navbar/navbar'
+import { getSiteUrl } from '@/lib/branding'
 
 export default async function StudioLayout({ children }: { children: React.ReactNode }) {
   const blogPosts = await getNavBlogPosts()
@@ -8,8 +9,8 @@ export default async function StudioLayout({ children }: { children: React.React
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Sim',
-    url: 'https://sim.ai',
-    logo: 'https://sim.ai/logo/primary/small.png',
+    url: getSiteUrl(),
+    logo: `${getSiteUrl()}/logo/primary/small.png`,
     sameAs: ['https://x.com/simdotai'],
   }
 
@@ -17,10 +18,10 @@ export default async function StudioLayout({ children }: { children: React.React
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'Sim',
-    url: 'https://sim.ai',
+    url: getSiteUrl(),
     potentialAction: {
       '@type': 'SearchAction',
-      target: 'https://sim.ai/search?q={search_term_string}',
+      target: `${getSiteUrl()}/search?q={search_term_string}`,
       'query-input': 'required name=search_term_string',
     },
   }

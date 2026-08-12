@@ -11,7 +11,6 @@ export const PulseBlock: BlockConfig<PulseParserOutput> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Pulse into the workflow. Extract text from PDF documents, images, and Office files via URL or upload.',
-  docsLink: 'https://docs.sim.ai/tools/pulse',
   category: 'tools',
   integrationType: IntegrationType.AI,
   tags: ['document-processing', 'ocr'],

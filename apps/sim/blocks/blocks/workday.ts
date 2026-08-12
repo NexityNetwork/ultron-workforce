@@ -8,7 +8,6 @@ export const WorkdayBlock: BlockConfig = {
   description: 'Manage workers, hiring, onboarding, and HR operations in Workday',
   longDescription:
     'Integrate Workday HRIS into your workflow. Create pre-hires, hire employees, manage worker profiles, assign onboarding plans, handle job changes, retrieve compensation data, and process terminations.',
-  docsLink: 'https://docs.sim.ai/tools/workday',
   category: 'tools',
   integrationType: IntegrationType.HR,
   tags: ['hiring', 'project-management'],

@@ -1,6 +1,7 @@
 import type { ToolConfig } from '@/tools/types'
 import type { WikipediaRandomPageResponse } from '@/tools/wikipedia/types'
 import { WIKIPEDIA_RANDOM_PAGE_OUTPUT_PROPERTIES } from '@/tools/wikipedia/types'
+import { getSiteUrl } from '@/lib/branding'
 
 export const randomPageTool: ToolConfig<Record<string, never>, WikipediaRandomPageResponse> = {
   id: 'wikipedia_random',
@@ -16,7 +17,7 @@ export const randomPageTool: ToolConfig<Record<string, never>, WikipediaRandomPa
     },
     method: 'GET',
     headers: () => ({
-      'User-Agent': 'Sim/1.0 (https://sim.ai)',
+      'User-Agent': `Workflow-Agent/1.0 (${getSiteUrl()})`,
       Accept: 'application/json',
     }),
   },

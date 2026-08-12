@@ -33,7 +33,6 @@ export const StagehandBlock: BlockConfig<StagehandResponse> = {
   authMode: AuthMode.ApiKey,
   longDescription:
     'Integrate Stagehand into the workflow. Can extract structured data from webpages or run an autonomous agent to perform tasks.',
-  docsLink: 'https://docs.sim.ai/tools/stagehand',
   category: 'tools',
   integrationType: IntegrationType.Automation,
   tags: ['web-scraping', 'automation', 'agentic'],

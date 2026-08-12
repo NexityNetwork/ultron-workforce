@@ -4,6 +4,7 @@ import type {
   WikipediaPageSummaryResponse,
 } from '@/tools/wikipedia/types'
 import { WIKIPEDIA_PAGE_SUMMARY_OUTPUT_PROPERTIES } from '@/tools/wikipedia/types'
+import { getSiteUrl } from '@/lib/branding'
 
 export const pageSummaryTool: ToolConfig<WikipediaPageSummaryParams, WikipediaPageSummaryResponse> =
   {
@@ -28,7 +29,7 @@ export const pageSummaryTool: ToolConfig<WikipediaPageSummaryParams, WikipediaPa
       },
       method: 'GET',
       headers: () => ({
-        'User-Agent': 'Sim/1.0 (https://sim.ai)',
+        'User-Agent': `Workflow-Agent/1.0 (${getSiteUrl()})`,
         Accept: 'application/json',
       }),
     },

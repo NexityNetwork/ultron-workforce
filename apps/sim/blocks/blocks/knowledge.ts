@@ -18,7 +18,6 @@ export const KnowledgeBlock: BlockConfig = {
   bgColor: '#00B0B0',
   icon: PackageSearchIcon,
   category: 'blocks',
-  docsLink: 'https://docs.sim.ai/blocks/knowledge',
   subBlocks: [
     {
       id: 'operation',

@@ -13,7 +13,6 @@ export const Mem0Block: BlockConfig<Mem0Response> = {
   category: 'tools',
   integrationType: IntegrationType.AI,
   tags: ['llm', 'knowledge-base', 'agentic'],
-  docsLink: 'https://docs.sim.ai/tools/mem0',
   subBlocks: [
     {
       id: 'operation',

@@ -17,7 +17,6 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { Badge, ChevronDown } from '@/components/emcn'
 import { Lock } from '@/components/emcn/icons'
-import { GithubIcon } from '@/components/icons'
 import { DemoRequestModal } from '@/app/(home)/components/demo-request/demo-request-modal'
 import { AccessControlPanel } from '@/app/(home)/components/enterprise/components/access-control-panel'
 import { AuditLogPreview } from '@/app/(home)/components/enterprise/components/audit-log-preview'
@@ -87,26 +86,6 @@ function TrustStrip() {
           </strong>
           <span className='font-[430] font-season text-[color-mix(in_srgb,var(--landing-text-subtle)_55%,transparent)] text-xs leading-none tracking-[0.02em] transition-colors group-hover:text-[color-mix(in_srgb,var(--landing-text-subtle)_75%,transparent)]'>
             Type II →
-          </span>
-        </div>
-      </Link>
-
-      {/* Open Source -- center */}
-      <Link
-        href='https://github.com/simstudioai/sim'
-        target='_blank'
-        rel='noopener noreferrer'
-        className='group flex items-center gap-3 border-[var(--landing-bg-elevated)] border-b px-4 py-3.5 transition-colors hover:bg-[#212121] sm:border-r sm:border-b-0'
-      >
-        <div className='flex h-[22px] w-[22px] shrink-0 items-center justify-center rounded-full bg-[#FFCC02]/10'>
-          <GithubIcon width={11} height={11} className='text-[#FFCC02]/75' />
-        </div>
-        <div className='flex flex-col gap-[3px]'>
-          <strong className='font-[430] font-season text-small text-white leading-none'>
-            Open Source
-          </strong>
-          <span className='font-[430] font-season text-[color-mix(in_srgb,var(--landing-text-subtle)_55%,transparent)] text-xs leading-none tracking-[0.02em] transition-colors group-hover:text-[color-mix(in_srgb,var(--landing-text-subtle)_75%,transparent)]'>
-            View on GitHub →
           </span>
         </div>
       </Link>

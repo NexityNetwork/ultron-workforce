@@ -8,7 +8,6 @@ export const ResendBlock: BlockConfig = {
   description: 'Send emails and manage contacts with Resend.',
   longDescription:
     'Integrate Resend into your workflow. Send emails, retrieve email status, manage contacts, and view domains. Requires API Key.',
-  docsLink: 'https://docs.sim.ai/tools/resend',
   category: 'tools',
   integrationType: IntegrationType.Email,
   tags: ['email-marketing', 'messaging'],

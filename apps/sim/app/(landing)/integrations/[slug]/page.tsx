@@ -10,6 +10,7 @@ import integrations from '../data/integrations.json'
 import type { AuthType, FAQItem, Integration } from '../data/types'
 import { IntegrationFAQ } from './components/integration-faq'
 import { TemplateCardButton } from './components/template-card-button'
+import { getSiteUrl } from '@/lib/branding'
 
 const allIntegrations = integrations as Integration[]
 const INTEGRATION_COUNT = allIntegrations.length
@@ -351,7 +352,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
           {/* CTAs */}
           <div className='flex flex-wrap gap-2'>
             <a
-              href='https://sim.ai'
+              href='${getSiteUrl()}'
               className='inline-flex h-[32px] items-center rounded-[5px] border border-[var(--white)] bg-[var(--white)] px-2.5 font-[430] font-season text-[14px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
             >
               Start building free
@@ -660,7 +661,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
               </dl>
               <div className='mt-5 flex flex-col gap-2'>
                 <a
-                  href='https://sim.ai'
+                  href='${getSiteUrl()}'
                   className='flex h-[32px] w-full items-center justify-center rounded-[5px] border border-[var(--white)] bg-[var(--white)] font-[430] font-season text-[13px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
                 >
                   Get started free
@@ -785,7 +786,7 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
             uses. Free to start — no credit card required.
           </p>
           <a
-            href='https://sim.ai'
+            href={getSiteUrl()}
             className='inline-flex h-[32px] items-center rounded-[5px] border border-[var(--white)] bg-[var(--white)] px-2.5 font-[430] font-season text-[14px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
           >
             Build for free →
