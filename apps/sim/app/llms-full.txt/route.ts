@@ -3,6 +3,7 @@ import { getBrandConfig } from '@/ee/whitelabeling'
 
 export async function GET() {
   const brandName = getBrandConfig().name
+  const supportEmail = getBrandConfig().supportEmail ?? ''
   const baseUrl = getBaseUrl()
 
   const llmsFullContent = `# ${brandName} — Build AI Agents & Run Your Agentic Workforce
@@ -153,14 +154,10 @@ Built-in table creation and management:
 ## Links
 
 - **Website**: ${baseUrl}
-- **Discord**: https://discord.gg/Hr4UWYEcTT
-- **LinkedIn**: https://linkedin.com/company/simstudioai
 
 ## Support
 
-- **Email**: help@sim.ai
-- **Security Issues**: security@sim.ai
-- **Community Discord**: https://discord.gg/Hr4UWYEcTT
+- **Email**: ${supportEmail}
 
 ## Legal
 

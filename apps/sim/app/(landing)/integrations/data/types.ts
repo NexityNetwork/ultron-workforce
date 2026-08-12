@@ -27,7 +27,7 @@ export interface Integration {
   longDescription: string
   bgColor: string
   iconName: string
-  docsUrl: string
+  docsUrl?: string
   operations: OperationInfo[]
   operationCount: number
   triggers: TriggerInfo[]

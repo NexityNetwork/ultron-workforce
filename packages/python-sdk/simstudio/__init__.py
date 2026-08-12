@@ -87,10 +87,10 @@ class SimStudioClient:
     
     Args:
         api_key: Your Sim API key
-        base_url: Base URL for the Sim API (defaults to https://sim.ai)
+        base_url: Base URL for the Sim API (defaults to http://localhost:3000)
     """
     
-    def __init__(self, api_key: str, base_url: str = "https://sim.ai"):
+    def __init__(self, api_key: str, base_url: str = "http://localhost:3000"):
         self.api_key = api_key
         self.base_url = base_url.rstrip('/')
         self._session = requests.Session()

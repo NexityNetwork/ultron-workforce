@@ -7,7 +7,7 @@
     "longDescription": "Access and manage secrets stored in 1Password vaults using the Connect API or Service Account SDK. List vaults, retrieve items with their fields and secrets, create new items, update existing ones, delete items, and resolve secret references.",
     "bgColor": "#E0E0E0",
     "iconName": "OnePasswordIcon",
-    "docsUrl": "https://docs.sim.ai/tools/onepassword",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Vaults",
@@ -52,7 +52,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["secrets-management", "identity"]
+    "tags": [
+      "secrets-management",
+      "identity"
+    ]
   },
   {
     "type": "a2a",
@@ -62,7 +65,7 @@
     "longDescription": "Use the A2A (Agent-to-Agent) protocol to interact with external AI agents. ",
     "bgColor": "#4151B5",
     "iconName": "A2AIcon",
-    "docsUrl": "https://docs.sim.ai/blocks/a2a",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -103,7 +106,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["agentic", "automation"]
+    "tags": [
+      "agentic",
+      "automation"
+    ]
   },
   {
     "type": "agentmail",
@@ -113,7 +119,7 @@
     "longDescription": "Integrate AgentMail into your workflow. Create and manage email inboxes, send and receive messages, reply to threads, manage drafts, and organize threads with labels. Requires API Key.",
     "bgColor": "#000000",
     "iconName": "AgentMailIcon",
-    "docsUrl": "https://docs.sim.ai/tools/agentmail",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -206,7 +212,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["messaging"]
+    "tags": [
+      "messaging"
+    ]
   },
   {
     "type": "ahrefs",
@@ -257,7 +265,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["seo", "marketing", "data-analytics"]
+    "tags": [
+      "seo",
+      "marketing",
+      "data-analytics"
+    ]
   },
   {
     "type": "airtable",
@@ -267,7 +279,7 @@
     "longDescription": "Integrates Airtable into the workflow. Can list bases, list tables (with schema), and create, get, list, or update records. Can also be used in trigger mode to trigger a workflow when an update is made to an Airtable table.",
     "bgColor": "#E0E0E0",
     "iconName": "AirtableIcon",
-    "docsUrl": "https://docs.sim.ai/tools/airtable",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Bases",
@@ -314,7 +326,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["spreadsheet", "automation"]
+    "tags": [
+      "spreadsheet",
+      "automation"
+    ]
   },
   {
     "type": "airweave",
@@ -332,7 +347,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["vector-search", "knowledge-base"]
+    "tags": [
+      "vector-search",
+      "knowledge-base"
+    ]
   },
   {
     "type": "algolia",
@@ -342,7 +360,7 @@
     "longDescription": "Integrate Algolia into your workflow. Search indices, manage records (add, update, delete, browse), configure index settings, and perform batch operations.",
     "bgColor": "#003DFF",
     "iconName": "AlgoliaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/algolia",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -411,7 +429,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["vector-search", "knowledge-base"]
+    "tags": [
+      "vector-search",
+      "knowledge-base"
+    ]
   },
   {
     "type": "dynamodb",
@@ -421,7 +442,7 @@
     "longDescription": "Integrate Amazon DynamoDB into workflows. Supports Get, Put, Query, Scan, Update, Delete, and Introspect operations on DynamoDB tables.",
     "bgColor": "linear-gradient(45deg, #2E27AD 0%, #527FFF 100%)",
     "iconName": "DynamoDBIcon",
-    "docsUrl": "https://docs.sim.ai/tools/dynamodb",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Item",
@@ -458,7 +479,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["cloud", "data-warehouse"]
+    "tags": [
+      "cloud",
+      "data-warehouse"
+    ]
   },
   {
     "type": "rds",
@@ -468,7 +492,7 @@
     "longDescription": "Integrate Amazon RDS Aurora Serverless into the workflow using the Data API. Can query, insert, update, delete, and execute raw SQL without managing database connections.",
     "bgColor": "linear-gradient(45deg, #2E27AD 0%, #527FFF 100%)",
     "iconName": "RDSIcon",
-    "docsUrl": "https://docs.sim.ai/tools/rds",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Query (SELECT)",
@@ -501,7 +525,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["cloud", "data-warehouse"]
+    "tags": [
+      "cloud",
+      "data-warehouse"
+    ]
   },
   {
     "type": "sqs",
@@ -511,7 +538,7 @@
     "longDescription": "Integrate Amazon SQS into the workflow. Can send messages to SQS queues.",
     "bgColor": "linear-gradient(45deg, #2E27AD 0%, #527FFF 100%)",
     "iconName": "SQSIcon",
-    "docsUrl": "https://docs.sim.ai/tools/sqs",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -524,7 +551,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["cloud", "messaging", "automation"]
+    "tags": [
+      "cloud",
+      "messaging",
+      "automation"
+    ]
   },
   {
     "type": "amplitude",
@@ -534,7 +565,7 @@
     "longDescription": "Integrate Amplitude into your workflow to track events, identify users and groups, search for users, query analytics, and retrieve revenue data.",
     "bgColor": "#1B1F3B",
     "iconName": "AmplitudeIcon",
-    "docsUrl": "https://docs.sim.ai/tools/amplitude",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Event",
@@ -587,7 +618,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["data-analytics", "marketing"]
+    "tags": [
+      "data-analytics",
+      "marketing"
+    ]
   },
   {
     "type": "apify",
@@ -597,7 +631,7 @@
     "longDescription": "Integrate Apify into your workflow. Run any Apify actor with custom input and retrieve results. Supports both synchronous and asynchronous execution with automatic dataset fetching.",
     "bgColor": "#E0E0E0",
     "iconName": "ApifyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/apify",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Run Actor",
@@ -614,7 +648,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "automation",
-    "tags": ["web-scraping", "automation", "data-analytics"]
+    "tags": [
+      "web-scraping",
+      "automation",
+      "data-analytics"
+    ]
   },
   {
     "type": "apollo",
@@ -624,7 +662,7 @@
     "longDescription": "Integrates Apollo.io into the workflow. Search for people and companies, enrich contact data, manage your CRM contacts and accounts, add contacts to sequences, and create tasks.",
     "bgColor": "#EBF212",
     "iconName": "ApolloIcon",
-    "docsUrl": "https://docs.sim.ai/tools/apollo",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search People",
@@ -733,7 +771,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["enrichment", "sales-engagement"]
+    "tags": [
+      "enrichment",
+      "sales-engagement"
+    ]
   },
   {
     "type": "arxiv",
@@ -743,7 +784,7 @@
     "longDescription": "Integrates ArXiv into the workflow. Can search for papers, get paper details, and get author papers. Does not require OAuth or an API key.",
     "bgColor": "#E0E0E0",
     "iconName": "ArxivIcon",
-    "docsUrl": "https://docs.sim.ai/tools/arxiv",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search Papers",
@@ -764,7 +805,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["document-processing", "knowledge-base"]
+    "tags": [
+      "document-processing",
+      "knowledge-base"
+    ]
   },
   {
     "type": "asana",
@@ -774,7 +818,7 @@
     "longDescription": "Integrate Asana into the workflow. Can read, write, and update tasks.",
     "bgColor": "#E0E0E0",
     "iconName": "AsanaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/asana",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Task",
@@ -807,7 +851,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["project-management", "ticketing", "automation"]
+    "tags": [
+      "project-management",
+      "ticketing",
+      "automation"
+    ]
   },
   {
     "type": "ashby",
@@ -817,7 +865,7 @@
     "longDescription": "Integrate Ashby into the workflow. Manage candidates (list, get, create, update, search, tag), applications (list, get, create, change stage), jobs (list, get), job postings (list, get), offers (list, get), notes (list, create), interviews (list), and reference data (sources, tags, archive reasons, custom fields, departments, locations, openings, users).",
     "bgColor": "#5D4ED6",
     "iconName": "AshbyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/ashby",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Candidates",
@@ -969,7 +1017,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "hr",
-    "tags": ["hiring"]
+    "tags": [
+      "hiring"
+    ]
   },
   {
     "type": "attio",
@@ -979,7 +1029,7 @@
     "longDescription": "Connect to Attio to manage CRM records (people, companies, custom objects), notes, tasks, lists, list entries, comments, workspace members, and webhooks.",
     "bgColor": "#1D1E20",
     "iconName": "AttioIcon",
-    "docsUrl": "https://docs.sim.ai/tools/attio",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Records",
@@ -1007,7 +1057,7 @@
       },
       {
         "name": "Assert Record (Upsert)",
-        "description": "Upsert a record in Attio — creates it if no match is found, updates it if a match exists"
+        "description": "Upsert a record in Attio \u2014 creates it if no match is found, updates it if a match exists"
       },
       {
         "name": "List Notes",
@@ -1263,7 +1313,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "crm",
-    "tags": ["sales-engagement", "enrichment"]
+    "tags": [
+      "sales-engagement",
+      "enrichment"
+    ]
   },
   {
     "type": "secrets_manager",
@@ -1273,7 +1326,7 @@
     "longDescription": "Integrate AWS Secrets Manager into the workflow. Can retrieve, create, update, list, and delete secrets.",
     "bgColor": "linear-gradient(45deg, #BD0816 0%, #FF5252 100%)",
     "iconName": "SecretsManagerIcon",
-    "docsUrl": "https://docs.sim.ai/tools/secrets-manager",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Secret",
@@ -1302,7 +1355,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["cloud", "secrets-management"]
+    "tags": [
+      "cloud",
+      "secrets-management"
+    ]
   },
   {
     "type": "textract_v2",
@@ -1312,7 +1368,7 @@
     "longDescription": "Integrate AWS Textract into your workflow to extract text, tables, forms, and key-value pairs from documents. Single-page mode supports JPEG, PNG, and single-page PDF. Multi-page mode supports multi-page PDF and TIFF.",
     "bgColor": "linear-gradient(135deg, #055F4E 0%, #56C0A7 100%)",
     "iconName": "TextractIcon",
-    "docsUrl": "https://docs.sim.ai/tools/textract",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -1320,7 +1376,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "ocr", "cloud"]
+    "tags": [
+      "document-processing",
+      "ocr",
+      "cloud"
+    ]
   },
   {
     "type": "microsoft_ad",
@@ -1330,7 +1390,7 @@
     "longDescription": "Integrate Azure Active Directory into your workflows. List, create, update, and delete users and groups. Manage group memberships programmatically.",
     "bgColor": "#0078D4",
     "iconName": "AzureIcon",
-    "docsUrl": "https://docs.sim.ai/tools/microsoft_ad",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Users",
@@ -1391,7 +1451,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["identity", "microsoft-365"]
+    "tags": [
+      "identity",
+      "microsoft-365"
+    ]
   },
   {
     "type": "box",
@@ -1401,7 +1464,7 @@
     "longDescription": "Integrate Box into your workflow to manage files, folders, and e-signatures. Upload and download files, search content, create folders, send documents for e-signature, track signing status, and more.",
     "bgColor": "#FFFFFF",
     "iconName": "BoxCompanyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/box",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Upload File",
@@ -1470,7 +1533,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["cloud", "content-management", "e-signatures"]
+    "tags": [
+      "cloud",
+      "content-management",
+      "e-signatures"
+    ]
   },
   {
     "type": "brandfetch",
@@ -1480,7 +1547,7 @@
     "longDescription": "Integrate Brandfetch into your workflow. Retrieve brand logos, colors, fonts, and company data by domain, ticker, or name search.",
     "bgColor": "#000000",
     "iconName": "BrandfetchIcon",
-    "docsUrl": "https://docs.sim.ai/tools/brandfetch",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Brand",
@@ -1497,7 +1564,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["enrichment", "marketing"]
+    "tags": [
+      "enrichment",
+      "marketing"
+    ]
   },
   {
     "type": "browser_use",
@@ -1507,7 +1577,7 @@
     "longDescription": "Integrate Browser Use into the workflow. Can navigate the web and perform actions as if a real user was interacting with the browser.",
     "bgColor": "#181C1E",
     "iconName": "BrowserUseIcon",
-    "docsUrl": "https://docs.sim.ai/tools/browser_use",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -1515,7 +1585,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "automation",
-    "tags": ["web-scraping", "automation", "agentic"]
+    "tags": [
+      "web-scraping",
+      "automation",
+      "agentic"
+    ]
   },
   {
     "type": "calcom",
@@ -1525,7 +1599,7 @@
     "longDescription": "Integrate Cal.com into your workflow. Create and manage bookings, event types, schedules, and check availability slots. Supports creating, listing, rescheduling, and canceling bookings, as well as managing event types and schedules. Can also trigger workflows based on Cal.com webhook events (booking created, cancelled, rescheduled). Connect your Cal.com account via OAuth.",
     "bgColor": "#FFFFFE",
     "iconName": "CalComIcon",
-    "docsUrl": "https://docs.sim.ai/tools/calcom",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Bookings",
@@ -1656,7 +1730,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["scheduling", "calendar", "meeting"]
+    "tags": [
+      "scheduling",
+      "calendar",
+      "meeting"
+    ]
   },
   {
     "type": "calendly",
@@ -1666,7 +1744,7 @@
     "longDescription": "Integrate Calendly into your workflow. Manage event types, scheduled events, invitees, and webhooks. Can also trigger workflows based on Calendly webhook events (invitee scheduled, invitee canceled, routing form submitted). Requires Personal Access Token.",
     "bgColor": "#FFFFFF",
     "iconName": "CalendlyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/calendly",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Current User",
@@ -1724,7 +1802,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["scheduling", "calendar", "meeting"]
+    "tags": [
+      "scheduling",
+      "calendar",
+      "meeting"
+    ]
   },
   {
     "type": "circleback",
@@ -1734,7 +1816,7 @@
     "longDescription": "Receive meeting notes, action items, transcripts, and recordings when meetings are processed. Circleback uses webhooks to push data to your workflows.",
     "bgColor": "linear-gradient(180deg, #E0F7FA 0%, #FFFFFF 100%)",
     "iconName": "CirclebackIcon",
-    "docsUrl": "https://docs.sim.ai/tools/circleback",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [
@@ -1758,7 +1840,11 @@
     "authType": "none",
     "category": "triggers",
     "integrationType": "ai",
-    "tags": ["meeting", "note-taking", "automation"]
+    "tags": [
+      "meeting",
+      "note-taking",
+      "automation"
+    ]
   },
   {
     "type": "clay",
@@ -1768,7 +1854,7 @@
     "longDescription": "Integrate Clay into the workflow. Can populate a table with data.",
     "bgColor": "#E0E0E0",
     "iconName": "ClayIcon",
-    "docsUrl": "https://docs.sim.ai/tools/clay",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -1776,7 +1862,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["enrichment", "sales-engagement", "data-analytics"]
+    "tags": [
+      "enrichment",
+      "sales-engagement",
+      "data-analytics"
+    ]
   },
   {
     "type": "clerk",
@@ -1786,7 +1876,7 @@
     "longDescription": "Integrate Clerk authentication and user management into your workflow. Create, update, delete, and list users. Manage organizations and their memberships. Monitor and control user sessions.",
     "bgColor": "#131316",
     "iconName": "ClerkIcon",
-    "docsUrl": "https://docs.sim.ai/tools/clerk",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Users",
@@ -1839,7 +1929,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["identity", "automation"]
+    "tags": [
+      "identity",
+      "automation"
+    ]
   },
   {
     "type": "cloudflare",
@@ -1849,7 +1942,7 @@
     "longDescription": "Integrate Cloudflare into the workflow. Manage zones (domains), DNS records, SSL/TLS certificates, zone settings, DNS analytics, and cache purging via the Cloudflare API.",
     "bgColor": "#F5F6FA",
     "iconName": "CloudflareIcon",
-    "docsUrl": "https://docs.sim.ai/tools/cloudflare",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Zones",
@@ -1910,7 +2003,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["cloud", "monitoring"]
+    "tags": [
+      "cloud",
+      "monitoring"
+    ]
   },
   {
     "type": "confluence_v2",
@@ -1920,7 +2016,7 @@
     "longDescription": "Integrate Confluence into the workflow. Can read, create, update, delete pages, manage comments, attachments, labels, and search content.",
     "bgColor": "#E0E0E0",
     "iconName": "ConfluenceIcon",
-    "docsUrl": "https://docs.sim.ai/tools/confluence",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Page",
@@ -2194,7 +2290,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["knowledge-base", "content-management", "note-taking"]
+    "tags": [
+      "knowledge-base",
+      "content-management",
+      "note-taking"
+    ]
   },
   {
     "type": "cursor_v2",
@@ -2241,7 +2341,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["agentic", "automation"]
+    "tags": [
+      "agentic",
+      "automation"
+    ]
   },
   {
     "type": "databricks",
@@ -2251,7 +2354,7 @@
     "longDescription": "Connect to Databricks to execute SQL queries against SQL warehouses, trigger and monitor job runs, manage clusters, and retrieve run outputs. Requires a Personal Access Token and workspace host URL.",
     "bgColor": "#F9F7F4",
     "iconName": "DatabricksIcon",
-    "docsUrl": "https://docs.sim.ai/tools/databricks",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Execute SQL",
@@ -2292,7 +2395,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "data-analytics", "cloud"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics",
+      "cloud"
+    ]
   },
   {
     "type": "datadog",
@@ -2302,7 +2409,7 @@
     "longDescription": "Integrate Datadog monitoring into workflows. Submit metrics, manage monitors, query logs, create events, handle downtimes, and more.",
     "bgColor": "#632CA6",
     "iconName": "DatadogIcon",
-    "docsUrl": "https://docs.sim.ai/tools/datadog",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Submit Metrics",
@@ -2359,7 +2466,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["monitoring", "incident-management", "error-tracking"]
+    "tags": [
+      "monitoring",
+      "incident-management",
+      "error-tracking"
+    ]
   },
   {
     "type": "devin",
@@ -2369,7 +2480,7 @@
     "longDescription": "Integrate Devin into your workflow. Create sessions to assign coding tasks, send messages to guide active sessions, and retrieve session status and results. Devin autonomously writes, runs, and tests code.",
     "bgColor": "#12141A",
     "iconName": "DevinIcon",
-    "docsUrl": "https://docs.sim.ai/tools/devin",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Session",
@@ -2394,7 +2505,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["agentic", "automation"]
+    "tags": [
+      "agentic",
+      "automation"
+    ]
   },
   {
     "type": "discord",
@@ -2404,7 +2518,7 @@
     "longDescription": "Comprehensive Discord integration: messages, threads, channels, roles, members, invites, and webhooks.",
     "bgColor": "#5865F2",
     "iconName": "DiscordIcon",
-    "docsUrl": "https://docs.sim.ai/tools/discord",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -2553,7 +2667,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "webhooks", "automation"]
+    "tags": [
+      "messaging",
+      "webhooks",
+      "automation"
+    ]
   },
   {
     "type": "docusign",
@@ -2563,7 +2681,7 @@
     "longDescription": "Create and send envelopes for e-signature, use templates, check signing status, download signed documents, and manage recipients with DocuSign.",
     "bgColor": "#FFFFFF",
     "iconName": "DocuSignIcon",
-    "docsUrl": "https://docs.sim.ai/tools/docusign",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Envelope",
@@ -2604,7 +2722,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["e-signatures", "document-processing"]
+    "tags": [
+      "e-signatures",
+      "document-processing"
+    ]
   },
   {
     "type": "dropbox",
@@ -2614,7 +2735,7 @@
     "longDescription": "Integrate Dropbox into your workflow for file management, sharing, and collaboration. Upload files, download content, create folders, manage shared links, and more.",
     "bgColor": "#0061FF",
     "iconName": "DropboxIcon",
-    "docsUrl": "https://docs.sim.ai/tools/dropbox",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Upload File",
@@ -2663,17 +2784,20 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["cloud", "document-processing"]
+    "tags": [
+      "cloud",
+      "document-processing"
+    ]
   },
   {
     "type": "dspy",
     "slug": "dspy",
     "name": "DSPy",
     "description": "Run predictions using self-hosted DSPy programs",
-    "longDescription": "Integrate with your self-hosted DSPy programs for LLM-powered predictions. Supports Predict, Chain of Thought, and ReAct agents. DSPy is the framework for programming—not prompting—language models.",
+    "longDescription": "Integrate with your self-hosted DSPy programs for LLM-powered predictions. Supports Predict, Chain of Thought, and ReAct agents. DSPy is the framework for programming\u2014not prompting\u2014language models.",
     "bgColor": "#E0E0E0",
     "iconName": "DsPyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/dspy",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Predict",
@@ -2694,7 +2818,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "agentic", "automation"]
+    "tags": [
+      "llm",
+      "agentic",
+      "automation"
+    ]
   },
   {
     "type": "dub",
@@ -2704,7 +2832,7 @@
     "longDescription": "Create, manage, and track short links with Dub. Supports custom domains, UTM parameters, link analytics, and more.",
     "bgColor": "#181C1E",
     "iconName": "DubIcon",
-    "docsUrl": "https://docs.sim.ai/tools/dub",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Link",
@@ -2741,7 +2869,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["link-management", "marketing", "data-analytics"]
+    "tags": [
+      "link-management",
+      "marketing",
+      "data-analytics"
+    ]
   },
   {
     "type": "duckduckgo",
@@ -2751,7 +2883,7 @@
     "longDescription": "Search the web using DuckDuckGo Instant Answers API. Returns instant answers, abstracts, related topics, and more. Free to use without an API key.",
     "bgColor": "#FFFFFF",
     "iconName": "DuckDuckGoIcon",
-    "docsUrl": "https://docs.sim.ai/tools/duckduckgo",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -2759,7 +2891,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "seo"]
+    "tags": [
+      "web-scraping",
+      "seo"
+    ]
   },
   {
     "type": "elasticsearch",
@@ -2769,7 +2904,7 @@
     "longDescription": "Integrate Elasticsearch into workflows for powerful search, indexing, and data management. Supports document CRUD operations, advanced search queries, bulk operations, index management, and cluster monitoring. Works with both self-hosted and Elastic Cloud deployments.",
     "bgColor": "#E0E0E0",
     "iconName": "ElasticsearchIcon",
-    "docsUrl": "https://docs.sim.ai/tools/elasticsearch",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -2830,7 +2965,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["vector-search", "data-analytics"]
+    "tags": [
+      "vector-search",
+      "data-analytics"
+    ]
   },
   {
     "type": "elevenlabs",
@@ -2840,7 +2978,7 @@
     "longDescription": "Integrate ElevenLabs into the workflow. Can convert text to speech.",
     "bgColor": "#181C1E",
     "iconName": "ElevenLabsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/elevenlabs",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -2848,7 +2986,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "media",
-    "tags": ["text-to-speech"]
+    "tags": [
+      "text-to-speech"
+    ]
   },
   {
     "type": "openai",
@@ -2858,7 +2998,7 @@
     "longDescription": "Integrate Embeddings into the workflow. Can generate embeddings from text.",
     "bgColor": "#10a37f",
     "iconName": "OpenAIIcon",
-    "docsUrl": "https://docs.sim.ai/tools/openai",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -2866,7 +3006,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "vector-search"]
+    "tags": [
+      "llm",
+      "vector-search"
+    ]
   },
   {
     "type": "enrich",
@@ -3001,7 +3144,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["enrichment", "data-analytics"]
+    "tags": [
+      "enrichment",
+      "data-analytics"
+    ]
   },
   {
     "type": "evernote",
@@ -3011,7 +3157,7 @@
     "longDescription": "Integrate with Evernote to manage notes, notebooks, and tags. Create, read, update, copy, search, and delete notes. Create and list notebooks and tags.",
     "bgColor": "#E0E0E0",
     "iconName": "EvernoteIcon",
-    "docsUrl": "https://docs.sim.ai/tools/evernote",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Note",
@@ -3064,7 +3210,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["note-taking", "knowledge-base"]
+    "tags": [
+      "note-taking",
+      "knowledge-base"
+    ]
   },
   {
     "type": "exa",
@@ -3074,7 +3223,7 @@
     "longDescription": "Integrate Exa into the workflow. Can search, get contents, find similar links, answer a question, and perform research.",
     "bgColor": "#1F40ED",
     "iconName": "ExaAIIcon",
-    "docsUrl": "https://docs.sim.ai/tools/exa",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -3103,7 +3252,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "enrichment"]
+    "tags": [
+      "web-scraping",
+      "enrichment"
+    ]
   },
   {
     "type": "extend_v2",
@@ -3113,7 +3265,7 @@
     "longDescription": "Integrate Extend AI into the workflow. Parse and extract structured content from documents or file references.",
     "bgColor": "#000000",
     "iconName": "ExtendIcon",
-    "docsUrl": "https://docs.sim.ai/tools/extend",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -3121,7 +3273,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "ocr"]
+    "tags": [
+      "document-processing",
+      "ocr"
+    ]
   },
   {
     "type": "fathom",
@@ -3131,7 +3286,7 @@
     "longDescription": "Integrate Fathom AI Notetaker into your workflow. List meetings, get transcripts and summaries, and manage team members and teams. Can also trigger workflows when new meeting content is ready.",
     "bgColor": "#181C1E",
     "iconName": "FathomIcon",
-    "docsUrl": "https://docs.sim.ai/tools/fathom",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Meetings",
@@ -3171,7 +3326,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["meeting", "note-taking"]
+    "tags": [
+      "meeting",
+      "note-taking"
+    ]
   },
   {
     "type": "file_v3",
@@ -3181,7 +3339,7 @@
     "longDescription": "Read and parse files from uploads or URLs, write new workspace files, or append content to existing files.",
     "bgColor": "#40916C",
     "iconName": "DocumentIcon",
-    "docsUrl": "https://docs.sim.ai/tools/file",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read",
@@ -3202,7 +3360,9 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["document-processing"]
+    "tags": [
+      "document-processing"
+    ]
   },
   {
     "type": "firecrawl",
@@ -3212,7 +3372,7 @@
     "longDescription": "Integrate Firecrawl into the workflow. Scrape pages, search the web, crawl entire sites, map URL structures, and extract structured data with AI.",
     "bgColor": "#181C1E",
     "iconName": "FirecrawlIcon",
-    "docsUrl": "https://docs.sim.ai/tools/firecrawl",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Scrape",
@@ -3245,7 +3405,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "automation",
-    "tags": ["web-scraping", "automation"]
+    "tags": [
+      "web-scraping",
+      "automation"
+    ]
   },
   {
     "type": "fireflies_v2",
@@ -3255,7 +3418,7 @@
     "longDescription": "Integrate Fireflies.ai into the workflow. Manage meeting transcripts, add bot to live meetings, create soundbites, and more. Can also trigger workflows when transcriptions complete.",
     "bgColor": "#100730",
     "iconName": "FirefliesIcon",
-    "docsUrl": "https://docs.sim.ai/tools/fireflies",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Transcripts",
@@ -3310,7 +3473,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "media",
-    "tags": ["meeting", "speech-to-text", "note-taking"]
+    "tags": [
+      "meeting",
+      "speech-to-text",
+      "note-taking"
+    ]
   },
   {
     "type": "gamma",
@@ -3320,7 +3487,7 @@
     "longDescription": "Integrate Gamma into the workflow. Can generate presentations, documents, webpages, and social posts from text, create from templates, check generation status, and browse themes and folders.",
     "bgColor": "#002253",
     "iconName": "GammaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/gamma",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Generate",
@@ -3349,7 +3516,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "design",
-    "tags": ["document-processing", "content-management"]
+    "tags": [
+      "document-processing",
+      "content-management"
+    ]
   },
   {
     "type": "github_v2",
@@ -3359,7 +3529,7 @@
     "longDescription": "Integrate Github into the workflow. Can get get PR details, create PR comment, get repository info, and get latest commit. Can be used in trigger mode to trigger a workflow when a PR is created, commented on, or a commit is pushed.",
     "bgColor": "#181C1E",
     "iconName": "GithubIcon",
-    "docsUrl": "https://docs.sim.ai/tools/github",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get PR details",
@@ -3756,7 +3926,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["version-control", "ci-cd"]
+    "tags": [
+      "version-control",
+      "ci-cd"
+    ]
   },
   {
     "type": "gitlab",
@@ -3766,7 +3939,7 @@
     "longDescription": "Integrate GitLab into the workflow. Can manage projects, issues, merge requests, pipelines, and add comments. Supports all core GitLab DevOps operations.",
     "bgColor": "#E0E0E0",
     "iconName": "GitLabIcon",
-    "docsUrl": "https://docs.sim.ai/tools/gitlab",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Projects",
@@ -3851,7 +4024,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["version-control", "ci-cd"]
+    "tags": [
+      "version-control",
+      "ci-cd"
+    ]
   },
   {
     "type": "gmail_v2",
@@ -3861,7 +4037,7 @@
     "longDescription": "Integrate Gmail into the workflow. Can send, read, search, and move emails. Can be used in trigger mode to trigger a workflow when a new email is received.",
     "bgColor": "#E0E0E0",
     "iconName": "GmailIcon",
-    "docsUrl": "https://docs.sim.ai/tools/gmail",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Email",
@@ -3918,7 +4094,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["google-workspace", "messaging"]
+    "tags": [
+      "google-workspace",
+      "messaging"
+    ]
   },
   {
     "type": "gong",
@@ -3928,7 +4107,7 @@
     "longDescription": "Integrate Gong into your workflow. Access call recordings, transcripts, user data, activity stats, scorecards, trackers, library content, coaching metrics, and more via the Gong API.",
     "bgColor": "#8039DF",
     "iconName": "GongIcon",
-    "docsUrl": "https://docs.sim.ai/tools/gong",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Calls",
@@ -4009,7 +4188,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["meeting", "sales-engagement", "speech-to-text"]
+    "tags": [
+      "meeting",
+      "sales-engagement",
+      "speech-to-text"
+    ]
   },
   {
     "type": "google_ads",
@@ -4019,7 +4202,7 @@
     "longDescription": "Connect to Google Ads to list accessible accounts, list campaigns, view ad group details, get performance metrics, and run custom GAQL queries.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleAdsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_ads",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Customers",
@@ -4052,7 +4235,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["marketing", "google-workspace", "data-analytics"]
+    "tags": [
+      "marketing",
+      "google-workspace",
+      "data-analytics"
+    ]
   },
   {
     "type": "google_bigquery",
@@ -4062,7 +4249,7 @@
     "longDescription": "Connect to Google BigQuery to run SQL queries, list datasets and tables, get table metadata, and insert rows.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleBigQueryIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_bigquery",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Run Query",
@@ -4091,7 +4278,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "google-workspace", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "google-workspace",
+      "data-analytics"
+    ]
   },
   {
     "type": "google_books",
@@ -4101,7 +4292,7 @@
     "longDescription": "Search for books using the Google Books API. Find volumes by title, author, ISBN, or keywords, and retrieve detailed information about specific books including descriptions, ratings, and publication details.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleBooksIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_books",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search Volumes",
@@ -4118,7 +4309,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["google-workspace", "knowledge-base", "content-management"]
+    "tags": [
+      "google-workspace",
+      "knowledge-base",
+      "content-management"
+    ]
   },
   {
     "type": "google_calendar_v2",
@@ -4128,7 +4323,7 @@
     "longDescription": "Integrate Google Calendar into the workflow. Can create, read, update, and list calendar events.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleCalendarIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_calendar",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Event",
@@ -4177,7 +4372,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["calendar", "scheduling", "google-workspace"]
+    "tags": [
+      "calendar",
+      "scheduling",
+      "google-workspace"
+    ]
   },
   {
     "type": "google_contacts",
@@ -4187,7 +4386,7 @@
     "longDescription": "Integrate Google Contacts into the workflow. Can create, read, update, delete, list, and search contacts.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleContactsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_contacts",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Contact",
@@ -4220,7 +4419,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["google-workspace", "customer-support", "enrichment"]
+    "tags": [
+      "google-workspace",
+      "customer-support",
+      "enrichment"
+    ]
   },
   {
     "type": "google_docs",
@@ -4230,7 +4433,7 @@
     "longDescription": "Integrate Google Docs into the workflow. Can read, write, and create documents.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleDocsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_docs",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Document",
@@ -4251,7 +4454,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["google-workspace", "document-processing", "content-management"]
+    "tags": [
+      "google-workspace",
+      "document-processing",
+      "content-management"
+    ]
   },
   {
     "type": "google_drive",
@@ -4261,7 +4468,7 @@
     "longDescription": "Integrate Google Drive into the workflow. Can create, upload, download, copy, move, delete, share files and manage permissions.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleDriveIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_drive",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Files",
@@ -4326,7 +4533,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["cloud", "google-workspace", "document-processing"]
+    "tags": [
+      "cloud",
+      "google-workspace",
+      "document-processing"
+    ]
   },
   {
     "type": "google_forms",
@@ -4336,7 +4547,7 @@
     "longDescription": "Integrate Google Forms into your workflow. Read form structure, get responses, create forms, update content, and manage notification watches.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleFormsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_forms",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Responses",
@@ -4387,7 +4598,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["google-workspace", "forms", "data-analytics"]
+    "tags": [
+      "google-workspace",
+      "forms",
+      "data-analytics"
+    ]
   },
   {
     "type": "google_groups",
@@ -4470,7 +4685,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["google-workspace", "messaging", "identity"]
+    "tags": [
+      "google-workspace",
+      "messaging",
+      "identity"
+    ]
   },
   {
     "type": "google_maps",
@@ -4480,7 +4699,7 @@
     "longDescription": "Integrate Google Maps Platform APIs into your workflow. Supports geocoding addresses to coordinates, reverse geocoding, getting directions between locations, calculating distance matrices, searching for places, retrieving place details, elevation data, and timezone information.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleMapsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_maps",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Geocode Address",
@@ -4541,7 +4760,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["google-workspace", "enrichment"]
+    "tags": [
+      "google-workspace",
+      "enrichment"
+    ]
   },
   {
     "type": "google_meet",
@@ -4551,7 +4773,7 @@
     "longDescription": "Integrate Google Meet into your workflow. Create meeting spaces, get space details, end conferences, list conference records, and view participants.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleMeetIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_meet",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Space",
@@ -4584,7 +4806,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["meeting", "google-workspace", "scheduling"]
+    "tags": [
+      "meeting",
+      "google-workspace",
+      "scheduling"
+    ]
   },
   {
     "type": "google_pagespeed",
@@ -4594,7 +4820,7 @@
     "longDescription": "Analyze web pages for performance, accessibility, SEO, and best practices using Google PageSpeed Insights API powered by Lighthouse.",
     "bgColor": "#E0E0E0",
     "iconName": "GooglePagespeedIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_pagespeed",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -4602,7 +4828,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["google-workspace", "seo", "monitoring"]
+    "tags": [
+      "google-workspace",
+      "seo",
+      "monitoring"
+    ]
   },
   {
     "type": "google_search",
@@ -4612,7 +4842,7 @@
     "longDescription": "Integrate Google Search into the workflow. Can search the web.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_search",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -4620,7 +4850,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["google-workspace", "web-scraping", "seo"]
+    "tags": [
+      "google-workspace",
+      "web-scraping",
+      "seo"
+    ]
   },
   {
     "type": "google_sheets_v2",
@@ -4630,7 +4864,7 @@
     "longDescription": "Integrate Google Sheets into the workflow with explicit sheet selection. Can read, write, append, update, clear data, create spreadsheets, get spreadsheet info, and copy sheets.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleSheetsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_sheets",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Data",
@@ -4683,7 +4917,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["spreadsheet", "google-workspace", "data-analytics"]
+    "tags": [
+      "spreadsheet",
+      "google-workspace",
+      "data-analytics"
+    ]
   },
   {
     "type": "google_slides_v2",
@@ -4693,7 +4931,7 @@
     "longDescription": "Integrate Google Slides into the workflow. Can read, write, create presentations, replace text, add slides, add images, get thumbnails, get page details, delete objects, duplicate objects, reorder slides, create tables, create shapes, and insert text.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleSlidesIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_slides",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Presentation",
@@ -4758,7 +4996,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["google-workspace", "document-processing", "content-management"]
+    "tags": [
+      "google-workspace",
+      "document-processing",
+      "content-management"
+    ]
   },
   {
     "type": "google_tasks",
@@ -4768,7 +5010,7 @@
     "longDescription": "Integrate Google Tasks into your workflow. Create, read, update, delete, and list tasks and task lists.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleTasksIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_tasks",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Task",
@@ -4801,7 +5043,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["google-workspace", "project-management", "scheduling"]
+    "tags": [
+      "google-workspace",
+      "project-management",
+      "scheduling"
+    ]
   },
   {
     "type": "google_translate",
@@ -4811,7 +5057,7 @@
     "longDescription": "Translate and detect languages using the Google Cloud Translation API. Supports auto-detection of the source language.",
     "bgColor": "#E0E0E0",
     "iconName": "GoogleTranslateIcon",
-    "docsUrl": "https://docs.sim.ai/tools/google_translate",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Translate Text",
@@ -4828,7 +5074,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["google-workspace", "content-management", "automation"]
+    "tags": [
+      "google-workspace",
+      "content-management",
+      "automation"
+    ]
   },
   {
     "type": "google_vault",
@@ -4875,7 +5125,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["google-workspace", "secrets-management", "document-processing"]
+    "tags": [
+      "google-workspace",
+      "secrets-management",
+      "document-processing"
+    ]
   },
   {
     "type": "grafana",
@@ -4885,7 +5139,7 @@
     "longDescription": "Integrate Grafana into workflows. Manage dashboards, alerts, annotations, data sources, folders, and monitor health status.",
     "bgColor": "#E0E0E0",
     "iconName": "GrafanaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/grafana",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Dashboards",
@@ -4970,7 +5224,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["monitoring", "data-analytics"]
+    "tags": [
+      "monitoring",
+      "data-analytics"
+    ]
   },
   {
     "type": "grain",
@@ -4980,7 +5237,7 @@
     "longDescription": "Integrate Grain into your workflow. Access meeting recordings, transcripts, highlights, and AI-generated summaries. Can also trigger workflows based on Grain webhook events.",
     "bgColor": "#F6FAF9",
     "iconName": "GrainIcon",
-    "docsUrl": "https://docs.sim.ai/tools/grain",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Recordings",
@@ -5066,7 +5323,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "media",
-    "tags": ["meeting", "note-taking"]
+    "tags": [
+      "meeting",
+      "note-taking"
+    ]
   },
   {
     "type": "granola",
@@ -5076,7 +5336,7 @@
     "longDescription": "Integrate Granola into your workflow to retrieve meeting notes, summaries, attendees, and transcripts.",
     "bgColor": "#B2C147",
     "iconName": "GranolaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/granola",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Notes",
@@ -5093,7 +5353,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["meeting", "note-taking"]
+    "tags": [
+      "meeting",
+      "note-taking"
+    ]
   },
   {
     "type": "greenhouse",
@@ -5103,7 +5366,7 @@
     "longDescription": "Integrate Greenhouse into the workflow. List and retrieve candidates, jobs, applications, users, departments, offices, and job stages from your Greenhouse ATS account.",
     "bgColor": "#469776",
     "iconName": "GreenhouseIcon",
-    "docsUrl": "https://docs.sim.ai/tools/greenhouse",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Candidates",
@@ -5156,7 +5419,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "hr",
-    "tags": ["hiring"]
+    "tags": [
+      "hiring"
+    ]
   },
   {
     "type": "greptile",
@@ -5166,7 +5431,7 @@
     "longDescription": "Query and search codebases using natural language with Greptile. Get AI-generated answers about your code, find relevant files, and understand complex codebases.",
     "bgColor": "#e5e5e5",
     "iconName": "GreptileIcon",
-    "docsUrl": "https://docs.sim.ai/tools/greptile",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Query",
@@ -5191,7 +5456,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["version-control", "knowledge-base"]
+    "tags": [
+      "version-control",
+      "knowledge-base"
+    ]
   },
   {
     "type": "hex",
@@ -5201,7 +5469,7 @@
     "longDescription": "Integrate Hex into your workflow. Run projects, check run status, manage collections and groups, list users, and view data connections. Requires a Hex API token.",
     "bgColor": "#14151A",
     "iconName": "HexIcon",
-    "docsUrl": "https://docs.sim.ai/tools/hex",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Run Project",
@@ -5274,7 +5542,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["data-warehouse", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics"
+    ]
   },
   {
     "type": "hubspot",
@@ -5284,7 +5555,7 @@
     "longDescription": "Integrate HubSpot into your workflow. Manage contacts, companies, deals, tickets, and other CRM objects with powerful automation capabilities. Can be used in trigger mode to start workflows when contacts are created, deleted, or updated.",
     "bgColor": "#FF7A59",
     "iconName": "HubspotIcon",
-    "docsUrl": "https://docs.sim.ai/tools/hubspot",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Contacts",
@@ -5500,7 +5771,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "crm",
-    "tags": ["marketing", "sales-engagement", "customer-support"]
+    "tags": [
+      "marketing",
+      "sales-engagement",
+      "customer-support"
+    ]
   },
   {
     "type": "huggingface",
@@ -5510,7 +5785,7 @@
     "longDescription": "Integrate Hugging Face into the workflow. Can generate completions using the Hugging Face Inference API.",
     "bgColor": "#0B0F19",
     "iconName": "HuggingFaceIcon",
-    "docsUrl": "https://docs.sim.ai/tools/huggingface",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -5518,7 +5793,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "agentic"]
+    "tags": [
+      "llm",
+      "agentic"
+    ]
   },
   {
     "type": "hunter",
@@ -5528,7 +5806,7 @@
     "longDescription": "Integrate Hunter into the workflow. Can search domains, find email addresses, verify email addresses, discover companies, find companies, and count email addresses.",
     "bgColor": "#E0E0E0",
     "iconName": "HunterIOIcon",
-    "docsUrl": "https://docs.sim.ai/tools/hunter",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Domain Search",
@@ -5561,7 +5839,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "sales-intelligence",
-    "tags": ["enrichment", "sales-engagement"]
+    "tags": [
+      "enrichment",
+      "sales-engagement"
+    ]
   },
   {
     "type": "image_generator",
@@ -5571,7 +5852,7 @@
     "longDescription": "Integrate Image Generator into the workflow. Can generate images using DALL-E 3 or GPT Image.",
     "bgColor": "#4D5FFF",
     "iconName": "ImageIcon",
-    "docsUrl": "https://docs.sim.ai/tools/image_generator",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -5579,7 +5860,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["image-generation", "llm"]
+    "tags": [
+      "image-generation",
+      "llm"
+    ]
   },
   {
     "type": "imap",
@@ -5589,7 +5873,7 @@
     "longDescription": "Connect to any email server via IMAP protocol to trigger workflows when new emails are received. Supports Gmail, Outlook, Yahoo, and any other IMAP-compatible email provider.",
     "bgColor": "#6366F1",
     "iconName": "MailServerIcon",
-    "docsUrl": "https://docs.sim.ai/tools/imap",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [
@@ -5603,7 +5887,10 @@
     "authType": "none",
     "category": "triggers",
     "integrationType": "email",
-    "tags": ["messaging", "automation"]
+    "tags": [
+      "messaging",
+      "automation"
+    ]
   },
   {
     "type": "incidentio",
@@ -5613,7 +5900,7 @@
     "longDescription": "Integrate incident.io into the workflow. Manage incidents, actions, follow-ups, workflows, schedules, escalations, custom fields, and more.",
     "bgColor": "#E0E0E0",
     "iconName": "IncidentioIcon",
-    "docsUrl": "https://docs.sim.ai/tools/incidentio",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Incidents",
@@ -5798,7 +6085,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["incident-management", "monitoring"]
+    "tags": [
+      "incident-management",
+      "monitoring"
+    ]
   },
   {
     "type": "infisical",
@@ -5808,7 +6098,7 @@
     "longDescription": "Integrate Infisical into your workflow. List, get, create, update, and delete secrets across project environments.",
     "bgColor": "#F7FE62",
     "iconName": "InfisicalIcon",
-    "docsUrl": "https://docs.sim.ai/tools/infisical",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Secrets",
@@ -5837,7 +6127,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["secrets-management"]
+    "tags": [
+      "secrets-management"
+    ]
   },
   {
     "type": "intercom_v2",
@@ -5847,7 +6139,7 @@
     "longDescription": "Integrate Intercom into the workflow. Can create, get, update, list, search, and delete contacts; create, get, and list companies; get, list, reply, and search conversations; create and get tickets; and create messages.",
     "bgColor": "#E0E0E0",
     "iconName": "IntercomIcon",
-    "docsUrl": "https://docs.sim.ai/tools/intercom",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Contact",
@@ -5980,7 +6272,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "customer-support",
-    "tags": ["customer-support", "messaging"]
+    "tags": [
+      "customer-support",
+      "messaging"
+    ]
   },
   {
     "type": "jina",
@@ -5990,7 +6285,7 @@
     "longDescription": "Integrate Jina AI into the workflow. Search the web and get LLM-friendly results, or extract clean content from specific URLs with advanced parsing options.",
     "bgColor": "#333333",
     "iconName": "JinaAIIcon",
-    "docsUrl": "https://docs.sim.ai/tools/jina",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read URL",
@@ -6007,7 +6302,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "knowledge-base"]
+    "tags": [
+      "web-scraping",
+      "knowledge-base"
+    ]
   },
   {
     "type": "jira",
@@ -6017,7 +6315,7 @@
     "longDescription": "Integrate Jira into the workflow. Can read, write, and update issues. Can also trigger workflows based on Jira webhook events.",
     "bgColor": "#E0E0E0",
     "iconName": "JiraIcon",
-    "docsUrl": "https://docs.sim.ai/tools/jira",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Issue",
@@ -6153,7 +6451,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["project-management", "ticketing"]
+    "tags": [
+      "project-management",
+      "ticketing"
+    ]
   },
   {
     "type": "jira_service_management",
@@ -6163,7 +6464,7 @@
     "longDescription": "Integrate with Jira Service Management for IT service management. Create and manage service requests, handle customers and organizations, track SLAs, and manage queues.",
     "bgColor": "#E0E0E0",
     "iconName": "JiraServiceManagementIcon",
-    "docsUrl": "https://docs.sim.ai/tools/jira-service-management",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Service Desks",
@@ -6256,7 +6557,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "customer-support",
-    "tags": ["customer-support", "ticketing", "incident-management"]
+    "tags": [
+      "customer-support",
+      "ticketing",
+      "incident-management"
+    ]
   },
   {
     "type": "kalshi_v2",
@@ -6266,7 +6571,7 @@
     "longDescription": "Integrate Kalshi prediction markets into the workflow. Can get markets, market, events, event, balance, positions, orders, orderbook, trades, candlesticks, fills, series, exchange status, and place/cancel/amend trades.",
     "bgColor": "#09C285",
     "iconName": "KalshiIcon",
-    "docsUrl": "https://docs.sim.ai/tools/kalshi",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Markets",
@@ -6343,7 +6648,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["prediction-markets", "data-analytics"]
+    "tags": [
+      "prediction-markets",
+      "data-analytics"
+    ]
   },
   {
     "type": "ketch",
@@ -6353,7 +6661,7 @@
     "longDescription": "Integrate Ketch into the workflow. Retrieve and update consent preferences, manage subscription topics and controls, and submit data subject rights requests for access, deletion, correction, or processing restriction.",
     "bgColor": "#9B5CFF",
     "iconName": "KetchIcon",
-    "docsUrl": "https://docs.sim.ai/tools/ketch",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Consent",
@@ -6382,7 +6690,9 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["identity"]
+    "tags": [
+      "identity"
+    ]
   },
   {
     "type": "knowledge",
@@ -6392,7 +6702,7 @@
     "longDescription": "Integrate Knowledge into the workflow. Perform full CRUD operations on documents, chunks, and tags.",
     "bgColor": "#00B0B0",
     "iconName": "PackageSearchIcon",
-    "docsUrl": "https://docs.sim.ai/blocks/knowledge",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -6465,7 +6775,7 @@
     "longDescription": "Send run data to LangSmith to trace executions, attach metadata, and monitor workflow performance.",
     "bgColor": "#181C1E",
     "iconName": "LangsmithIcon",
-    "docsUrl": "https://docs.sim.ai/tools/langsmith",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Run",
@@ -6482,7 +6792,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["monitoring", "llm", "data-analytics"]
+    "tags": [
+      "monitoring",
+      "llm",
+      "data-analytics"
+    ]
   },
   {
     "type": "launchdarkly",
@@ -6492,7 +6806,7 @@
     "longDescription": "Integrate LaunchDarkly into your workflow. List, create, update, toggle, and delete feature flags. Manage projects, environments, segments, members, and audit logs. Requires API Key.",
     "bgColor": "#191919",
     "iconName": "LaunchDarklyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/launchdarkly",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Flags",
@@ -6549,7 +6863,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["feature-flags", "ci-cd"]
+    "tags": [
+      "feature-flags",
+      "ci-cd"
+    ]
   },
   {
     "type": "lemlist",
@@ -6559,7 +6876,7 @@
     "longDescription": "Integrate Lemlist into your workflow. Retrieve campaign activities and replies, get lead information, and send emails through the Lemlist inbox.",
     "bgColor": "#316BFF",
     "iconName": "LemlistIcon",
-    "docsUrl": "https://docs.sim.ai/tools/lemlist",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Activities",
@@ -6626,7 +6943,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["sales-engagement", "email-marketing", "automation"]
+    "tags": [
+      "sales-engagement",
+      "email-marketing",
+      "automation"
+    ]
   },
   {
     "type": "linear",
@@ -6636,7 +6957,7 @@
     "longDescription": "Integrate Linear into the workflow. Can manage issues, comments, projects, labels, workflow states, cycles, attachments, and more. Can also trigger workflows based on Linear webhook events.",
     "bgColor": "#5E6AD2",
     "iconName": "LinearIcon",
-    "docsUrl": "https://docs.sim.ai/tools/linear",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Issues",
@@ -7033,7 +7354,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["project-management", "ticketing"]
+    "tags": [
+      "project-management",
+      "ticketing"
+    ]
   },
   {
     "type": "linkedin",
@@ -7043,7 +7367,7 @@
     "longDescription": "Integrate LinkedIn into workflows. Share posts to your personal feed and access your LinkedIn profile information.",
     "bgColor": "#0072B1",
     "iconName": "LinkedInIcon",
-    "docsUrl": "https://docs.sim.ai/tools/linkedin",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Share Post",
@@ -7060,7 +7384,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "social",
-    "tags": ["marketing", "sales-engagement", "enrichment"]
+    "tags": [
+      "marketing",
+      "sales-engagement",
+      "enrichment"
+    ]
   },
   {
     "type": "linkup",
@@ -7070,7 +7398,7 @@
     "longDescription": "Integrate Linkup into the workflow. Can search the web.",
     "bgColor": "#D6D3C7",
     "iconName": "LinkupIcon",
-    "docsUrl": "https://docs.sim.ai/tools/linkup",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -7078,7 +7406,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "enrichment"]
+    "tags": [
+      "web-scraping",
+      "enrichment"
+    ]
   },
   {
     "type": "loops",
@@ -7088,7 +7419,7 @@
     "longDescription": "Integrate Loops into the workflow. Create and manage contacts, send transactional emails, and trigger event-based automations.",
     "bgColor": "#FAFAF9",
     "iconName": "LoopsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/loops",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Contact",
@@ -7137,7 +7468,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["email-marketing", "marketing", "automation"]
+    "tags": [
+      "email-marketing",
+      "marketing",
+      "automation"
+    ]
   },
   {
     "type": "luma",
@@ -7147,7 +7482,7 @@
     "longDescription": "Integrate Luma into the workflow. Can create events, update events, get event details, list calendar events, get guest lists, and add guests to events.",
     "bgColor": "#FFFFFF",
     "iconName": "LumaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/luma",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Event",
@@ -7180,7 +7515,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["events", "calendar", "scheduling"]
+    "tags": [
+      "events",
+      "calendar",
+      "scheduling"
+    ]
   },
   {
     "type": "mailchimp",
@@ -7190,7 +7529,7 @@
     "longDescription": "Integrate Mailchimp into the workflow. Can manage audiences (lists), list members, campaigns, automation workflows, templates, reports, segments, tags, merge fields, interest categories, landing pages, signup forms, and batch operations.",
     "bgColor": "#FFE01B",
     "iconName": "MailchimpIcon",
-    "docsUrl": "https://docs.sim.ai/tools/mailchimp",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Audiences",
@@ -7491,7 +7830,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["email-marketing", "marketing", "automation"]
+    "tags": [
+      "email-marketing",
+      "marketing",
+      "automation"
+    ]
   },
   {
     "type": "mailgun",
@@ -7501,7 +7844,7 @@
     "longDescription": "Integrate Mailgun into your workflow. Send transactional emails, manage mailing lists and members, view domain information, and track email events. Supports text and HTML emails, tags for tracking, and comprehensive list management.",
     "bgColor": "#E0E0E0",
     "iconName": "MailgunIcon",
-    "docsUrl": "https://docs.sim.ai/tools/mailgun",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -7542,7 +7885,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["messaging", "email-marketing"]
+    "tags": [
+      "messaging",
+      "email-marketing"
+    ]
   },
   {
     "type": "mem0",
@@ -7552,7 +7898,7 @@
     "longDescription": "Integrate Mem0 into the workflow. Can add, search, and retrieve memories.",
     "bgColor": "#181C1E",
     "iconName": "Mem0Icon",
-    "docsUrl": "https://docs.sim.ai/tools/mem0",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Add Memories",
@@ -7573,7 +7919,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "knowledge-base", "agentic"]
+    "tags": [
+      "llm",
+      "knowledge-base",
+      "agentic"
+    ]
   },
   {
     "type": "memory",
@@ -7583,7 +7933,7 @@
     "longDescription": "Integrate Memory into the workflow. Can add, get a memory, get all memories, and delete memories.",
     "bgColor": "#F64F9E",
     "iconName": "BrainIcon",
-    "docsUrl": "https://docs.sim.ai/tools/memory",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Add Memory",
@@ -7616,7 +7966,7 @@
     "longDescription": "Integrate Microsoft Dataverse into your workflow. Create, read, update, delete, upsert, associate, query, search, and execute actions and functions against Dataverse tables using the Web API. Supports bulk operations, FetchXML, file uploads, and relevance search. Works with Dynamics 365, Power Platform, and custom Dataverse environments.",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftDataverseIcon",
-    "docsUrl": "https://docs.sim.ai/tools/microsoft_dataverse",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Records",
@@ -7693,7 +8043,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["microsoft-365", "data-warehouse", "cloud"]
+    "tags": [
+      "microsoft-365",
+      "data-warehouse",
+      "cloud"
+    ]
   },
   {
     "type": "microsoft_excel_v2",
@@ -7703,7 +8057,7 @@
     "longDescription": "Integrate Microsoft Excel into the workflow with explicit sheet selection. Can read and write data in specific sheets.",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftExcelIcon",
-    "docsUrl": "https://docs.sim.ai/tools/microsoft_excel",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Data",
@@ -7720,7 +8074,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["spreadsheet", "microsoft-365"]
+    "tags": [
+      "spreadsheet",
+      "microsoft-365"
+    ]
   },
   {
     "type": "microsoft_planner",
@@ -7730,7 +8087,7 @@
     "longDescription": "Integrate Microsoft Planner into the workflow. Manage tasks, plans, buckets, and task details including checklists and references.",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftPlannerIcon",
-    "docsUrl": "https://docs.sim.ai/tools/microsoft_planner",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Task",
@@ -7791,7 +8148,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["project-management", "microsoft-365", "ticketing"]
+    "tags": [
+      "project-management",
+      "microsoft-365",
+      "ticketing"
+    ]
   },
   {
     "type": "microsoft_teams",
@@ -7801,7 +8162,7 @@
     "longDescription": "Integrate Microsoft Teams into the workflow. Read, write, update, and delete chat and channel messages. Reply to messages, add reactions, and list team/channel members. Can be used in trigger mode to trigger a workflow when a message is sent to a chat or channel. To mention users in messages, wrap their name in `<at>` tags: `<at>userName</at>`",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftTeamsIcon",
-    "docsUrl": "https://docs.sim.ai/tools/microsoft_teams",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Chat Messages",
@@ -7872,7 +8233,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "microsoft-365"]
+    "tags": [
+      "messaging",
+      "microsoft-365"
+    ]
   },
   {
     "type": "mistral_parse_v3",
@@ -7882,7 +8246,7 @@
     "longDescription": "Integrate Mistral Parse into the workflow. Can extract text from uploaded PDF documents, or from a URL.",
     "bgColor": "#000000",
     "iconName": "MistralIcon",
-    "docsUrl": "https://docs.sim.ai/tools/mistral_parse",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -7890,7 +8254,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "ocr"]
+    "tags": [
+      "document-processing",
+      "ocr"
+    ]
   },
   {
     "type": "mongodb",
@@ -7900,7 +8267,7 @@
     "longDescription": "Integrate MongoDB into the workflow. Can find, insert, update, delete, and aggregate data.",
     "bgColor": "#E0E0E0",
     "iconName": "MongoDBIcon",
-    "docsUrl": "https://docs.sim.ai/tools/mongodb",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Find Documents",
@@ -7933,7 +8300,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "cloud"]
+    "tags": [
+      "data-warehouse",
+      "cloud"
+    ]
   },
   {
     "type": "mysql",
@@ -7943,7 +8313,7 @@
     "longDescription": "Integrate MySQL into the workflow. Can query, insert, update, delete, and execute raw SQL.",
     "bgColor": "#E0E0E0",
     "iconName": "MySQLIcon",
-    "docsUrl": "https://docs.sim.ai/tools/mysql",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Query (SELECT)",
@@ -7976,7 +8346,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics"
+    ]
   },
   {
     "type": "neo4j",
@@ -7986,7 +8359,7 @@
     "longDescription": "Integrate Neo4j graph database into the workflow. Can query, create, merge, update, and delete nodes and relationships.",
     "bgColor": "#FFFFFF",
     "iconName": "Neo4jIcon",
-    "docsUrl": "https://docs.sim.ai/tools/neo4j",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Query (MATCH)",
@@ -8023,7 +8396,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics"
+    ]
   },
   {
     "type": "notion_v2",
@@ -8033,7 +8409,7 @@
     "longDescription": "Integrate with Notion into the workflow. Can read page, read database, create page, create database, append content, query database, and search workspace.",
     "bgColor": "#181C1E",
     "iconName": "NotionIcon",
-    "docsUrl": "https://docs.sim.ai/tools/notion",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -8041,7 +8417,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["note-taking", "knowledge-base", "content-management"]
+    "tags": [
+      "note-taking",
+      "knowledge-base",
+      "content-management"
+    ]
   },
   {
     "type": "obsidian",
@@ -8051,7 +8431,7 @@
     "longDescription": "Read, create, update, search, and delete notes in your Obsidian vault. Manage periodic notes, execute commands, and patch content at specific locations. Requires the Obsidian Local REST API plugin.",
     "bgColor": "#0F0F0F",
     "iconName": "ObsidianIcon",
-    "docsUrl": "https://docs.sim.ai/tools/obsidian",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Files",
@@ -8120,7 +8500,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["note-taking", "knowledge-base"]
+    "tags": [
+      "note-taking",
+      "knowledge-base"
+    ]
   },
   {
     "type": "okta",
@@ -8130,7 +8513,7 @@
     "longDescription": "Integrate Okta identity management into your workflow. List, create, update, activate, suspend, and delete users. Reset passwords. Manage groups and group membership.",
     "bgColor": "#191919",
     "iconName": "OktaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/okta",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Users",
@@ -8211,7 +8594,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["identity", "automation"]
+    "tags": [
+      "identity",
+      "automation"
+    ]
   },
   {
     "type": "onedrive",
@@ -8221,7 +8607,7 @@
     "longDescription": "Integrate OneDrive into the workflow. Can create text and Excel files, upload files, download files, list files, and delete files or folders.",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftOneDriveIcon",
-    "docsUrl": "https://docs.sim.ai/tools/onedrive",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Folder",
@@ -8254,7 +8640,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["microsoft-365", "cloud", "document-processing"]
+    "tags": [
+      "microsoft-365",
+      "cloud",
+      "document-processing"
+    ]
   },
   {
     "type": "outlook",
@@ -8264,7 +8654,7 @@
     "longDescription": "Integrate Outlook into the workflow. Can read, draft, send, forward, and move email messages. Can be used in trigger mode to trigger a workflow when a new email is received.",
     "bgColor": "#E0E0E0",
     "iconName": "OutlookIcon",
-    "docsUrl": "https://docs.sim.ai/tools/outlook",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Email",
@@ -8309,7 +8699,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["microsoft-365", "messaging", "automation"]
+    "tags": [
+      "microsoft-365",
+      "messaging",
+      "automation"
+    ]
   },
   {
     "type": "pagerduty",
@@ -8319,7 +8713,7 @@
     "longDescription": "Integrate PagerDuty into your workflow to list, create, and update incidents, add notes, list services, and check on-call schedules.",
     "bgColor": "#06AC38",
     "iconName": "PagerDutyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/pagerduty",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Incidents",
@@ -8352,7 +8746,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["incident-management", "monitoring"]
+    "tags": [
+      "incident-management",
+      "monitoring"
+    ]
   },
   {
     "type": "parallel_ai",
@@ -8362,7 +8759,7 @@
     "longDescription": "Integrate Parallel AI into the workflow. Can search the web, extract information from URLs, and conduct deep research.",
     "bgColor": "#E0E0E0",
     "iconName": "ParallelIcon",
-    "docsUrl": "https://docs.sim.ai/tools/parallel-ai",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -8383,7 +8780,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "llm", "agentic"]
+    "tags": [
+      "web-scraping",
+      "llm",
+      "agentic"
+    ]
   },
   {
     "type": "perplexity",
@@ -8393,7 +8794,7 @@
     "longDescription": "Integrate Perplexity into the workflow. Can generate completions using Perplexity AI chat models or perform web searches with advanced filtering.",
     "bgColor": "#20808D",
     "iconName": "PerplexityIcon",
-    "docsUrl": "https://docs.sim.ai/tools/perplexity",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Chat",
@@ -8410,7 +8811,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "web-scraping", "agentic"]
+    "tags": [
+      "llm",
+      "web-scraping",
+      "agentic"
+    ]
   },
   {
     "type": "pinecone",
@@ -8420,7 +8825,7 @@
     "longDescription": "Integrate Pinecone into the workflow. Can generate embeddings, upsert text, search with text, fetch vectors, and search with vectors.",
     "bgColor": "#0D1117",
     "iconName": "PineconeIcon",
-    "docsUrl": "https://docs.sim.ai/tools/pinecone",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Generate Embeddings",
@@ -8449,7 +8854,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["vector-search", "knowledge-base"]
+    "tags": [
+      "vector-search",
+      "knowledge-base"
+    ]
   },
   {
     "type": "pipedrive",
@@ -8459,7 +8867,7 @@
     "longDescription": "Integrate Pipedrive into your workflow. Manage deals, contacts, sales pipeline, projects, activities, files, and communications with powerful CRM capabilities.",
     "bgColor": "#2E6936",
     "iconName": "PipedriveIcon",
-    "docsUrl": "https://docs.sim.ai/tools/pipedrive",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get All Deals",
@@ -8540,7 +8948,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "crm",
-    "tags": ["sales-engagement", "project-management"]
+    "tags": [
+      "sales-engagement",
+      "project-management"
+    ]
   },
   {
     "type": "polymarket",
@@ -8550,7 +8961,7 @@
     "longDescription": "Integrate Polymarket prediction markets into the workflow. Can get markets, market, events, event, tags, series, orderbook, price, midpoint, price history, last trade price, spread, tick size, positions, trades, activity, leaderboard, holders, and search.",
     "bgColor": "#4C82FB",
     "iconName": "PolymarketIcon",
-    "docsUrl": "https://docs.sim.ai/tools/polymarket",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Markets",
@@ -8639,7 +9050,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["prediction-markets", "data-analytics"]
+    "tags": [
+      "prediction-markets",
+      "data-analytics"
+    ]
   },
   {
     "type": "postgresql",
@@ -8649,7 +9063,7 @@
     "longDescription": "Integrate PostgreSQL into the workflow. Can query, insert, update, delete, and execute raw SQL.",
     "bgColor": "#336791",
     "iconName": "PostgresIcon",
-    "docsUrl": "https://docs.sim.ai/tools/postgresql",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Query (SELECT)",
@@ -8682,7 +9096,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["data-warehouse", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics"
+    ]
   },
   {
     "type": "posthog",
@@ -8692,7 +9109,7 @@
     "longDescription": "Integrate PostHog into your workflow. Track events, manage feature flags, analyze user behavior, run experiments, create surveys, and access session recordings.",
     "bgColor": "#E0E0E0",
     "iconName": "PosthogIcon",
-    "docsUrl": "https://docs.sim.ai/tools/posthog",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Capture Event",
@@ -8873,7 +9290,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["data-analytics", "monitoring"]
+    "tags": [
+      "data-analytics",
+      "monitoring"
+    ]
   },
   {
     "type": "profound",
@@ -8883,7 +9303,7 @@
     "longDescription": "Track how your brand appears across AI platforms. Monitor visibility scores, sentiment, citations, bot traffic, referrals, content optimization, and prompt volumes with Profound.",
     "bgColor": "#000000",
     "iconName": "ProfoundIcon",
-    "docsUrl": "https://docs.sim.ai/tools/profound",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Categories",
@@ -8988,7 +9408,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["seo", "data-analytics"]
+    "tags": [
+      "seo",
+      "data-analytics"
+    ]
   },
   {
     "type": "pulse_v2",
@@ -8998,7 +9421,7 @@
     "longDescription": "Integrate Pulse into the workflow. Extract text from PDF documents, images, and Office files via upload or file references.",
     "bgColor": "#E0E0E0",
     "iconName": "PulseIcon",
-    "docsUrl": "https://docs.sim.ai/tools/pulse",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -9006,7 +9429,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "ocr"]
+    "tags": [
+      "document-processing",
+      "ocr"
+    ]
   },
   {
     "type": "qdrant",
@@ -9037,7 +9463,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["vector-search", "knowledge-base"]
+    "tags": [
+      "vector-search",
+      "knowledge-base"
+    ]
   },
   {
     "type": "quiver",
@@ -9047,7 +9476,7 @@
     "longDescription": "Generate SVG images from text prompts or vectorize raster images into SVGs using QuiverAI. Supports reference images, style instructions, and multiple output generation.",
     "bgColor": "#000000",
     "iconName": "QuiverIcon",
-    "docsUrl": "https://docs.sim.ai/tools/quiver",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Text to SVG",
@@ -9068,7 +9497,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "design",
-    "tags": ["image-generation"]
+    "tags": [
+      "image-generation"
+    ]
   },
   {
     "type": "reddit",
@@ -9078,7 +9509,7 @@
     "longDescription": "Integrate Reddit into workflows. Read posts, comments, and search content. Submit posts, vote, reply, edit, manage messages, and access user and subreddit info.",
     "bgColor": "#FF5700",
     "iconName": "RedditIcon",
-    "docsUrl": "https://docs.sim.ai/tools/reddit",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Posts",
@@ -9155,7 +9586,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "social",
-    "tags": ["content-management", "web-scraping"]
+    "tags": [
+      "content-management",
+      "web-scraping"
+    ]
   },
   {
     "type": "redis",
@@ -9165,7 +9599,7 @@
     "longDescription": "Connect to any Redis instance to perform key-value, hash, list, and utility operations via a direct connection.",
     "bgColor": "#FF4438",
     "iconName": "RedisIcon",
-    "docsUrl": "https://docs.sim.ai/tools/redis",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get",
@@ -9262,7 +9696,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["cloud", "data-warehouse"]
+    "tags": [
+      "cloud",
+      "data-warehouse"
+    ]
   },
   {
     "type": "reducto_v2",
@@ -9272,7 +9709,7 @@
     "longDescription": "Integrate Reducto Parse into the workflow. Can extract text from uploaded PDF documents or file references.",
     "bgColor": "#5c0c5c",
     "iconName": "ReductoIcon",
-    "docsUrl": "https://docs.sim.ai/tools/reducto",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -9280,7 +9717,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "ocr"]
+    "tags": [
+      "document-processing",
+      "ocr"
+    ]
   },
   {
     "type": "resend",
@@ -9290,7 +9730,7 @@
     "longDescription": "Integrate Resend into your workflow. Send emails, retrieve email status, manage contacts, and view domains. Requires API Key.",
     "bgColor": "#181C1E",
     "iconName": "ResendIcon",
-    "docsUrl": "https://docs.sim.ai/tools/resend",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Email",
@@ -9331,7 +9771,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["email-marketing", "messaging"]
+    "tags": [
+      "email-marketing",
+      "messaging"
+    ]
   },
   {
     "type": "revenuecat",
@@ -9341,7 +9784,7 @@
     "longDescription": "Integrate RevenueCat into the workflow. Manage subscribers, entitlements, offerings, and Google Play subscriptions. Retrieve customer subscription status, grant or revoke promotional entitlements, record purchases, update subscriber attributes, and manage Google Play subscription billing.",
     "bgColor": "#F25A5A",
     "iconName": "RevenueCatIcon",
-    "docsUrl": "https://docs.sim.ai/tools/revenuecat",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Customer",
@@ -9390,7 +9833,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ecommerce",
-    "tags": ["payments", "subscriptions"]
+    "tags": [
+      "payments",
+      "subscriptions"
+    ]
   },
   {
     "type": "rippling",
@@ -9400,7 +9846,7 @@
     "longDescription": "Integrate Rippling Platform into your workflow. Manage workers, users, departments, teams, titles, work locations, business partners, supergroups, custom objects, custom apps, custom pages, custom settings, object categories, reports, and draft hires.",
     "bgColor": "#FFCC1C",
     "iconName": "RipplingIcon",
-    "docsUrl": "https://docs.sim.ai/tools/rippling",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Workers",
@@ -9753,7 +10199,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "hr",
-    "tags": ["hiring"]
+    "tags": [
+      "hiring"
+    ]
   },
   {
     "type": "rootly",
@@ -9763,7 +10211,7 @@
     "longDescription": "Integrate Rootly incident management into workflows. Create and manage incidents, alerts, services, severities, and retrospectives.",
     "bgColor": "#6C72C8",
     "iconName": "RootlyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/rootly",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Incident",
@@ -9880,7 +10328,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["incident-management", "monitoring"]
+    "tags": [
+      "incident-management",
+      "monitoring"
+    ]
   },
   {
     "type": "s3",
@@ -9890,7 +10341,7 @@
     "longDescription": "Integrate S3 into the workflow. Upload files, download objects, list bucket contents, delete objects, and copy objects between buckets. Requires AWS access key and secret access key.",
     "bgColor": "linear-gradient(45deg, #1B660F 0%, #6CAE3E 100%)",
     "iconName": "S3Icon",
-    "docsUrl": "https://docs.sim.ai/tools/s3",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Download File",
@@ -9919,7 +10370,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["cloud", "data-warehouse"]
+    "tags": [
+      "cloud",
+      "data-warehouse"
+    ]
   },
   {
     "type": "salesforce",
@@ -9929,7 +10383,7 @@
     "longDescription": "Integrate Salesforce into your workflow. Manage accounts, contacts, leads, opportunities, cases, and tasks with powerful automation capabilities.",
     "bgColor": "#E0E0E0",
     "iconName": "SalesforceIcon",
-    "docsUrl": "https://docs.sim.ai/tools/salesforce",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Accounts",
@@ -10078,7 +10532,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "crm",
-    "tags": ["sales-engagement", "customer-support"]
+    "tags": [
+      "sales-engagement",
+      "customer-support"
+    ]
   },
   {
     "type": "search",
@@ -10088,7 +10545,7 @@
     "longDescription": "Search the web using the Search tool. Each search costs $0.01 per query.",
     "bgColor": "#3B82F6",
     "iconName": "SearchIcon",
-    "docsUrl": "https://docs.sim.ai/tools/search",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -10096,7 +10553,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "seo"]
+    "tags": [
+      "web-scraping",
+      "seo"
+    ]
   },
   {
     "type": "sendgrid",
@@ -10106,7 +10566,7 @@
     "longDescription": "Integrate SendGrid into your workflow. Send transactional emails, manage marketing contacts and lists, and work with email templates. Supports dynamic templates, attachments, and comprehensive contact management.",
     "bgColor": "#1A82E2",
     "iconName": "SendgridIcon",
-    "docsUrl": "https://docs.sim.ai/tools/sendgrid",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Mail",
@@ -10179,7 +10639,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["email-marketing", "messaging"]
+    "tags": [
+      "email-marketing",
+      "messaging"
+    ]
   },
   {
     "type": "sentry",
@@ -10189,7 +10652,7 @@
     "longDescription": "Integrate Sentry into the workflow. Monitor issues, manage projects, track events, and coordinate releases across your applications.",
     "bgColor": "#E0E0E0",
     "iconName": "SentryIcon",
-    "docsUrl": "https://docs.sim.ai/tools/sentry",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Issues",
@@ -10246,7 +10709,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["error-tracking", "monitoring"]
+    "tags": [
+      "error-tracking",
+      "monitoring"
+    ]
   },
   {
     "type": "serper",
@@ -10256,7 +10722,7 @@
     "longDescription": "Integrate Serper into the workflow. Can search the web.",
     "bgColor": "#2B3543",
     "iconName": "SerperIcon",
-    "docsUrl": "https://docs.sim.ai/tools/serper",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -10264,7 +10730,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "seo"]
+    "tags": [
+      "web-scraping",
+      "seo"
+    ]
   },
   {
     "type": "servicenow",
@@ -10274,7 +10743,7 @@
     "longDescription": "Integrate ServiceNow into your workflow. Create, read, update, and delete records in any ServiceNow table including incidents, tasks, change requests, users, and more.",
     "bgColor": "#032D42",
     "iconName": "ServiceNowIcon",
-    "docsUrl": "https://docs.sim.ai/tools/servicenow",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Record",
@@ -10299,7 +10768,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "customer-support",
-    "tags": ["customer-support", "ticketing", "incident-management"]
+    "tags": [
+      "customer-support",
+      "ticketing",
+      "incident-management"
+    ]
   },
   {
     "type": "sftp",
@@ -10309,7 +10782,7 @@
     "longDescription": "Upload, download, list, and manage files on remote servers via SFTP. Supports both password and private key authentication for secure file transfers.",
     "bgColor": "#2D3748",
     "iconName": "SftpIcon",
-    "docsUrl": "https://docs.sim.ai/tools/sftp",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Upload Files",
@@ -10342,7 +10815,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "file-storage",
-    "tags": ["cloud", "automation"]
+    "tags": [
+      "cloud",
+      "automation"
+    ]
   },
   {
     "type": "sharepoint",
@@ -10352,7 +10828,7 @@
     "longDescription": "Integrate SharePoint into the workflow. Read/create pages, list sites, and work with lists (read, create, update items). Requires OAuth.",
     "bgColor": "#E0E0E0",
     "iconName": "MicrosoftSharepointIcon",
-    "docsUrl": "https://docs.sim.ai/tools/sharepoint",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Page",
@@ -10393,7 +10869,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["microsoft-365", "content-management", "document-processing"]
+    "tags": [
+      "microsoft-365",
+      "content-management",
+      "document-processing"
+    ]
   },
   {
     "type": "shopify",
@@ -10403,7 +10883,7 @@
     "longDescription": "Integrate Shopify into your workflow. Manage products, orders, customers, and inventory. Create, read, update, and delete products. List and manage orders. Handle customer data and adjust inventory levels.",
     "bgColor": "#FFFFFF",
     "iconName": "ShopifyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/shopify",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Product",
@@ -10496,7 +10976,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "ecommerce",
-    "tags": ["payments", "subscriptions"]
+    "tags": [
+      "payments",
+      "subscriptions"
+    ]
   },
   {
     "type": "similarweb",
@@ -10535,7 +11018,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["marketing", "data-analytics", "seo"]
+    "tags": [
+      "marketing",
+      "data-analytics",
+      "seo"
+    ]
   },
   {
     "type": "slack",
@@ -10545,7 +11032,7 @@
     "longDescription": "Integrate Slack into the workflow. Can send, update, and delete messages, send ephemeral messages visible only to a specific user, open/update/push modal views, publish Home tab views, create canvases, read messages, and add or remove reactions. Requires Bot Token instead of OAuth in advanced mode. Can be used in trigger mode to trigger a workflow when a message is sent to a channel.",
     "bgColor": "#611f69",
     "iconName": "SlackIcon",
-    "docsUrl": "https://docs.sim.ai/tools/slack",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -10660,7 +11147,11 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "webhooks", "automation"]
+    "tags": [
+      "messaging",
+      "webhooks",
+      "automation"
+    ]
   },
   {
     "type": "smtp",
@@ -10670,7 +11161,7 @@
     "longDescription": "Send emails using any SMTP server (Gmail, Outlook, custom servers, etc.). Configure SMTP connection settings and send emails with full control over content, recipients, and attachments.",
     "bgColor": "#2D3748",
     "iconName": "SmtpIcon",
-    "docsUrl": "https://docs.sim.ai/tools/smtp",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -10678,7 +11169,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "email",
-    "tags": ["email-marketing", "messaging"]
+    "tags": [
+      "email-marketing",
+      "messaging"
+    ]
   },
   {
     "type": "stt_v2",
@@ -10688,7 +11182,7 @@
     "longDescription": "Transcribe audio and video files to text using leading AI providers. Supports multiple languages, timestamps, and speaker diarization.",
     "bgColor": "#181C1E",
     "iconName": "STTIcon",
-    "docsUrl": "https://docs.sim.ai/tools/stt",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -10696,7 +11190,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["speech-to-text", "document-processing"]
+    "tags": [
+      "speech-to-text",
+      "document-processing"
+    ]
   },
   {
     "type": "ssh",
@@ -10706,7 +11203,7 @@
     "longDescription": "Execute commands, transfer files, and manage remote servers via SSH. Supports password and private key authentication for secure server access.",
     "bgColor": "#000000",
     "iconName": "SshIcon",
-    "docsUrl": "https://docs.sim.ai/tools/ssh",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Execute Command",
@@ -10767,7 +11264,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["cloud", "automation"]
+    "tags": [
+      "cloud",
+      "automation"
+    ]
   },
   {
     "type": "stagehand",
@@ -10777,7 +11277,7 @@
     "longDescription": "Integrate Stagehand into the workflow. Can extract structured data from webpages or run an autonomous agent to perform tasks.",
     "bgColor": "#FFC83C",
     "iconName": "StagehandIcon",
-    "docsUrl": "https://docs.sim.ai/tools/stagehand",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Extract Data",
@@ -10794,7 +11294,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "automation",
-    "tags": ["web-scraping", "automation", "agentic"]
+    "tags": [
+      "web-scraping",
+      "automation",
+      "agentic"
+    ]
   },
   {
     "type": "stripe",
@@ -10804,7 +11308,7 @@
     "longDescription": "Integrates Stripe into the workflow. Manage payment intents, customers, subscriptions, invoices, charges, products, prices, and events. Can be used in trigger mode to trigger a workflow when a Stripe event occurs.",
     "bgColor": "#635BFF",
     "iconName": "StripeIcon",
-    "docsUrl": "https://docs.sim.ai/tools/stripe",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Payment Intent",
@@ -11019,7 +11523,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ecommerce",
-    "tags": ["payments", "subscriptions", "webhooks"]
+    "tags": [
+      "payments",
+      "subscriptions",
+      "webhooks"
+    ]
   },
   {
     "type": "supabase",
@@ -11029,7 +11537,7 @@
     "longDescription": "Integrate Supabase into the workflow. Supports database operations (query, insert, update, delete, upsert), full-text search, RPC functions, row counting, vector search, and complete storage management (upload, download, list, move, copy, delete files and buckets).",
     "bgColor": "#1C1C1C",
     "iconName": "SupabaseIcon",
-    "docsUrl": "https://docs.sim.ai/tools/supabase",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Many Rows",
@@ -11126,7 +11634,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["cloud", "data-warehouse", "vector-search"]
+    "tags": [
+      "cloud",
+      "data-warehouse",
+      "vector-search"
+    ]
   },
   {
     "type": "tailscale",
@@ -11136,7 +11648,7 @@
     "longDescription": "Interact with the Tailscale API to manage devices, DNS, ACLs, auth keys, users, and routes across your tailnet.",
     "bgColor": "#2E2D2D",
     "iconName": "TailscaleIcon",
-    "docsUrl": "https://docs.sim.ai/tools/tailscale",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Devices",
@@ -11225,7 +11737,9 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "security",
-    "tags": ["monitoring"]
+    "tags": [
+      "monitoring"
+    ]
   },
   {
     "type": "tavily",
@@ -11235,7 +11749,7 @@
     "longDescription": "Integrate Tavily into the workflow. Can search the web and extract content from specific URLs. Requires API Key.",
     "bgColor": "#0066FF",
     "iconName": "TavilyIcon",
-    "docsUrl": "https://docs.sim.ai/tools/tavily",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search",
@@ -11260,7 +11774,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["web-scraping", "enrichment"]
+    "tags": [
+      "web-scraping",
+      "enrichment"
+    ]
   },
   {
     "type": "telegram",
@@ -11270,7 +11787,7 @@
     "longDescription": "Integrate Telegram into the workflow. Can send and delete messages. Can be used in trigger mode to trigger a workflow when a message is sent to a chat.",
     "bgColor": "#E0E0E0",
     "iconName": "TelegramIcon",
-    "docsUrl": "https://docs.sim.ai/tools/telegram",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Send Message",
@@ -11313,7 +11830,11 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "webhooks", "automation"]
+    "tags": [
+      "messaging",
+      "webhooks",
+      "automation"
+    ]
   },
   {
     "type": "tts",
@@ -11323,7 +11844,7 @@
     "longDescription": "Generate natural-sounding speech from text using state-of-the-art AI voices from OpenAI, Deepgram, ElevenLabs, Cartesia, Google Cloud, Azure, and PlayHT. Supports multiple voices, languages, and audio formats.",
     "bgColor": "#181C1E",
     "iconName": "TTSIcon",
-    "docsUrl": "https://docs.sim.ai/tools/tts",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -11331,7 +11852,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["text-to-speech", "llm"]
+    "tags": [
+      "text-to-speech",
+      "llm"
+    ]
   },
   {
     "type": "tinybird",
@@ -11358,7 +11882,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "analytics",
-    "tags": ["data-warehouse", "data-analytics"]
+    "tags": [
+      "data-warehouse",
+      "data-analytics"
+    ]
   },
   {
     "type": "translate",
@@ -11368,7 +11895,7 @@
     "longDescription": "Integrate Translate into the workflow. Can translate text to any language.",
     "bgColor": "#FF4B4B",
     "iconName": "TranslateIcon",
-    "docsUrl": "https://docs.sim.ai/tools/translate",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -11376,7 +11903,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["document-processing", "llm"]
+    "tags": [
+      "document-processing",
+      "llm"
+    ]
   },
   {
     "type": "trello",
@@ -11386,7 +11916,7 @@
     "longDescription": "Integrate with Trello to manage boards and cards. List boards, list cards, create cards, update cards, get actions, and add comments.",
     "bgColor": "#0052CC",
     "iconName": "TrelloIcon",
-    "docsUrl": "https://docs.sim.ai/tools/trello",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Lists",
@@ -11419,7 +11949,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "productivity",
-    "tags": ["project-management", "ticketing"]
+    "tags": [
+      "project-management",
+      "ticketing"
+    ]
   },
   {
     "type": "twilio_sms",
@@ -11429,7 +11962,7 @@
     "longDescription": "Integrate Twilio into the workflow. Can send SMS messages.",
     "bgColor": "#F22F46",
     "iconName": "TwilioIcon",
-    "docsUrl": "https://docs.sim.ai/tools/twilio",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -11437,7 +11970,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "automation"]
+    "tags": [
+      "messaging",
+      "automation"
+    ]
   },
   {
     "type": "twilio_voice",
@@ -11447,7 +11983,7 @@
     "longDescription": "Integrate Twilio Voice into the workflow. Make outbound calls and retrieve call recordings.",
     "bgColor": "#F22F46",
     "iconName": "TwilioIcon",
-    "docsUrl": "https://docs.sim.ai/tools/twilio_voice",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Make Call",
@@ -11474,7 +12010,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "text-to-speech"]
+    "tags": [
+      "messaging",
+      "text-to-speech"
+    ]
   },
   {
     "type": "typeform",
@@ -11484,7 +12023,7 @@
     "longDescription": "Integrate Typeform into the workflow. Can retrieve responses, download files, and get form insights. Can be used in trigger mode to trigger a workflow when a form is submitted. Requires API Key.",
     "bgColor": "#262627",
     "iconName": "TypeformIcon",
-    "docsUrl": "https://docs.sim.ai/tools/typeform",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Retrieve Responses",
@@ -11531,7 +12070,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "documents",
-    "tags": ["forms", "data-analytics"]
+    "tags": [
+      "forms",
+      "data-analytics"
+    ]
   },
   {
     "type": "upstash",
@@ -11541,7 +12083,7 @@
     "longDescription": "Connect to Upstash Redis to perform key-value, hash, list, and utility operations via the REST API.",
     "bgColor": "#181C1E",
     "iconName": "UpstashIcon",
-    "docsUrl": "https://docs.sim.ai/tools/upstash",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get",
@@ -11614,7 +12156,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "databases",
-    "tags": ["cloud", "data-warehouse"]
+    "tags": [
+      "cloud",
+      "data-warehouse"
+    ]
   },
   {
     "type": "vercel",
@@ -11624,7 +12169,7 @@
     "longDescription": "Integrate with Vercel to manage deployments, projects, domains, DNS records, environment variables, aliases, edge configs, teams, and more.",
     "bgColor": "#171717",
     "iconName": "VercelIcon",
-    "docsUrl": "https://docs.sim.ai/tools/vercel",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Deployments",
@@ -11833,7 +12378,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "developer-tools",
-    "tags": ["cloud", "ci-cd"]
+    "tags": [
+      "cloud",
+      "ci-cd"
+    ]
   },
   {
     "type": "video_generator_v2",
@@ -11843,7 +12391,7 @@
     "longDescription": "Generate high-quality videos from text prompts using leading AI providers. Supports multiple models, aspect ratios, resolutions, and provider-specific features like world consistency, camera controls, and audio generation.",
     "bgColor": "#181C1E",
     "iconName": "VideoIcon",
-    "docsUrl": "https://docs.sim.ai/tools/video-generator",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -11851,7 +12399,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["video-generation", "llm"]
+    "tags": [
+      "video-generation",
+      "llm"
+    ]
   },
   {
     "type": "vision_v2",
@@ -11861,7 +12412,7 @@
     "longDescription": "Integrate Vision into the workflow. Can analyze images with vision models.",
     "bgColor": "#4D5FFF",
     "iconName": "EyeIcon",
-    "docsUrl": "https://docs.sim.ai/tools/vision",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [],
@@ -11869,7 +12420,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "document-processing", "ocr"]
+    "tags": [
+      "llm",
+      "document-processing",
+      "ocr"
+    ]
   },
   {
     "type": "wealthbox",
@@ -11879,7 +12434,7 @@
     "longDescription": "Integrate Wealthbox into the workflow. Can read and write notes, read and write contacts, and read and write tasks.",
     "bgColor": "#E0E0E0",
     "iconName": "WealthboxIcon",
-    "docsUrl": "https://docs.sim.ai/tools/wealthbox",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Read Note",
@@ -11912,7 +12467,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "crm",
-    "tags": ["sales-engagement", "customer-support"]
+    "tags": [
+      "sales-engagement",
+      "customer-support"
+    ]
   },
   {
     "type": "webflow",
@@ -11922,7 +12480,7 @@
     "longDescription": "Integrates Webflow CMS into the workflow. Can create, get, list, update, or delete items in Webflow CMS collections. Manage your Webflow content programmatically. Can be used in trigger mode to trigger workflows when collection items change or forms are submitted.",
     "bgColor": "#E0E0E0",
     "iconName": "WebflowIcon",
-    "docsUrl": "https://docs.sim.ai/tools/webflow",
+    "docsUrl": "",
     "operations": [
       {
         "name": "List Items",
@@ -11972,7 +12530,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "design",
-    "tags": ["content-management", "seo"]
+    "tags": [
+      "content-management",
+      "seo"
+    ]
   },
   {
     "type": "whatsapp",
@@ -11982,7 +12543,7 @@
     "longDescription": "Integrate WhatsApp into the workflow. Can send messages.",
     "bgColor": "#25D366",
     "iconName": "WhatsAppIcon",
-    "docsUrl": "https://docs.sim.ai/tools/whatsapp",
+    "docsUrl": "",
     "operations": [],
     "operationCount": 0,
     "triggers": [
@@ -11996,7 +12557,10 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["messaging", "automation"]
+    "tags": [
+      "messaging",
+      "automation"
+    ]
   },
   {
     "type": "wikipedia",
@@ -12006,7 +12570,7 @@
     "longDescription": "Integrate Wikipedia into the workflow. Can get page summary, search pages, get page content, and get random page.",
     "bgColor": "#000000",
     "iconName": "WikipediaIcon",
-    "docsUrl": "https://docs.sim.ai/tools/wikipedia",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Page Summary",
@@ -12031,7 +12595,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "search",
-    "tags": ["knowledge-base", "web-scraping"]
+    "tags": [
+      "knowledge-base",
+      "web-scraping"
+    ]
   },
   {
     "type": "wordpress",
@@ -12041,7 +12608,7 @@
     "longDescription": "Integrate with WordPress to create, update, and manage posts, pages, media, comments, categories, tags, and users. Supports WordPress.com sites via OAuth and self-hosted WordPress sites using Application Passwords authentication.",
     "bgColor": "#21759B",
     "iconName": "WordpressIcon",
-    "docsUrl": "https://docs.sim.ai/tools/wordpress",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Post",
@@ -12154,7 +12721,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "design",
-    "tags": ["content-management", "seo"]
+    "tags": [
+      "content-management",
+      "seo"
+    ]
   },
   {
     "type": "workday",
@@ -12164,7 +12734,7 @@
     "longDescription": "Integrate Workday HRIS into your workflow. Create pre-hires, hire employees, manage worker profiles, assign onboarding plans, handle job changes, retrieve compensation data, and process terminations.",
     "bgColor": "#F5F0EB",
     "iconName": "WorkdayIcon",
-    "docsUrl": "https://docs.sim.ai/tools/workday",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Worker",
@@ -12213,7 +12783,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "hr",
-    "tags": ["hiring", "project-management"]
+    "tags": [
+      "hiring",
+      "project-management"
+    ]
   },
   {
     "type": "x",
@@ -12223,7 +12796,7 @@
     "longDescription": "Integrate X into the workflow. Search tweets, manage bookmarks, follow/block/mute users, like and retweet, view trends, and more.",
     "bgColor": "#000000",
     "iconName": "xIcon",
-    "docsUrl": "https://docs.sim.ai/tools/x",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Tweet",
@@ -12344,7 +12917,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "social",
-    "tags": ["marketing", "messaging"]
+    "tags": [
+      "marketing",
+      "messaging"
+    ]
   },
   {
     "type": "youtube",
@@ -12354,7 +12930,7 @@
     "longDescription": "Integrate YouTube into the workflow. Can search for videos, get trending videos, get video details, get video categories, get channel information, get all videos from a channel, get channel playlists, get playlist items, and get video comments.",
     "bgColor": "#FF0000",
     "iconName": "YouTubeIcon",
-    "docsUrl": "https://docs.sim.ai/tools/youtube",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Search Videos",
@@ -12399,7 +12975,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "media",
-    "tags": ["google-workspace", "marketing", "content-management"]
+    "tags": [
+      "google-workspace",
+      "marketing",
+      "content-management"
+    ]
   },
   {
     "type": "zendesk",
@@ -12409,7 +12989,7 @@
     "longDescription": "Integrate Zendesk into the workflow. Can get tickets, get ticket, create ticket, create tickets bulk, update ticket, update tickets bulk, delete ticket, merge tickets, get users, get user, get current user, search users, create user, create users bulk, update user, update users bulk, delete user, get organizations, get organization, autocomplete organizations, create organization, create organizations bulk, update organization, delete organization, search, search count.",
     "bgColor": "#E0E0E0",
     "iconName": "ZendeskIcon",
-    "docsUrl": "https://docs.sim.ai/tools/zendesk",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Get Tickets",
@@ -12522,7 +13102,10 @@
     "authType": "none",
     "category": "tools",
     "integrationType": "customer-support",
-    "tags": ["customer-support", "ticketing"]
+    "tags": [
+      "customer-support",
+      "ticketing"
+    ]
   },
   {
     "type": "zep",
@@ -12532,7 +13115,7 @@
     "longDescription": "Integrate Zep for long-term memory management. Create threads, add messages, retrieve context with AI-powered summaries and facts extraction.",
     "bgColor": "#E8E8E8",
     "iconName": "ZepIcon",
-    "docsUrl": "https://docs.sim.ai/tools/zep",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Thread",
@@ -12577,7 +13160,11 @@
     "authType": "api-key",
     "category": "tools",
     "integrationType": "ai",
-    "tags": ["llm", "knowledge-base", "agentic"]
+    "tags": [
+      "llm",
+      "knowledge-base",
+      "agentic"
+    ]
   },
   {
     "type": "zoom",
@@ -12587,7 +13174,7 @@
     "longDescription": "Integrate Zoom into workflows. Create, list, update, and delete Zoom meetings. Get meeting details, invitations, recordings, and participants. Manage cloud recordings programmatically.",
     "bgColor": "#2D8CFF",
     "iconName": "ZoomIcon",
-    "docsUrl": "https://docs.sim.ai/tools/zoom",
+    "docsUrl": "",
     "operations": [
       {
         "name": "Create Meeting",
@@ -12636,6 +13223,10 @@
     "authType": "oauth",
     "category": "tools",
     "integrationType": "communication",
-    "tags": ["meeting", "calendar", "scheduling"]
+    "tags": [
+      "meeting",
+      "calendar",
+      "scheduling"
+    ]
   }
 ]

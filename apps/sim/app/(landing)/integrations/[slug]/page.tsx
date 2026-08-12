@@ -358,31 +358,33 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
           {/* CTAs */}
           <div className='flex flex-wrap gap-2'>
             <a
-              href='${getSiteUrl()}'
+              href={getSiteUrl()}
               className='inline-flex h-[32px] items-center rounded-[5px] border border-[var(--white)] bg-[var(--white)] px-2.5 font-[430] font-season text-[14px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
             >
               Start building free
             </a>
-            <a
-              href={docsUrl}
-              target='_blank'
-              rel='noopener noreferrer'
-              className='inline-flex h-[32px] items-center gap-1.5 rounded-[5px] border border-[var(--landing-border-strong)] px-2.5 font-[430] font-season text-[14px] text-[var(--landing-text)] transition-colors hover:bg-[var(--landing-bg-elevated)]'
-            >
-              View docs
-              <svg
-                aria-hidden='true'
-                className='h-3 w-3'
-                fill='none'
-                stroke='currentColor'
-                strokeWidth={2}
-                viewBox='0 0 24 24'
+            {docsUrl && (
+              <a
+                href={docsUrl}
+                target='_blank'
+                rel='noopener noreferrer'
+                className='inline-flex h-[32px] items-center gap-1.5 rounded-[5px] border border-[var(--landing-border-strong)] px-2.5 font-[430] font-season text-[14px] text-[var(--landing-text)] transition-colors hover:bg-[var(--landing-bg-elevated)]'
               >
-                <path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6' />
-                <polyline points='15 3 21 3 21 9' />
-                <line x1='10' x2='21' y1='14' y2='3' />
-              </svg>
-            </a>
+                View docs
+                <svg
+                  aria-hidden='true'
+                  className='h-3 w-3'
+                  fill='none'
+                  stroke='currentColor'
+                  strokeWidth={2}
+                  viewBox='0 0 24 24'
+                >
+                  <path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6' />
+                  <polyline points='15 3 21 3 21 9' />
+                  <line x1='10' x2='21' y1='14' y2='3' />
+                </svg>
+              </a>
+            )}
           </div>
         </section>
 
@@ -667,31 +669,33 @@ export default async function IntegrationPage({ params }: { params: Promise<{ sl
               </dl>
               <div className='mt-5 flex flex-col gap-2'>
                 <a
-                  href='${getSiteUrl()}'
+                  href={getSiteUrl()}
                   className='flex h-[32px] w-full items-center justify-center rounded-[5px] border border-[var(--white)] bg-[var(--white)] font-[430] font-season text-[13px] text-[var(--landing-text-dark)] transition-colors hover:border-[#E0E0E0] hover:bg-[#E0E0E0]'
                 >
                   Get started free
                 </a>
-                <a
-                  href={docsUrl}
-                  target='_blank'
-                  rel='noopener noreferrer'
-                  className='flex h-[32px] w-full items-center justify-center gap-1.5 rounded-[5px] border border-[var(--landing-border-strong)] font-[430] font-season text-[13px] text-[var(--landing-text)] transition-colors hover:bg-[var(--landing-bg-elevated)]'
-                >
-                  View docs
-                  <svg
-                    aria-hidden='true'
-                    className='h-3 w-3'
-                    fill='none'
-                    stroke='currentColor'
-                    strokeWidth={2}
-                    viewBox='0 0 24 24'
+                {docsUrl && (
+                  <a
+                    href={docsUrl}
+                    target='_blank'
+                    rel='noopener noreferrer'
+                    className='flex h-[32px] w-full items-center justify-center gap-1.5 rounded-[5px] border border-[var(--landing-border-strong)] font-[430] font-season text-[13px] text-[var(--landing-text)] transition-colors hover:bg-[var(--landing-bg-elevated)]'
                   >
-                    <path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6' />
-                    <polyline points='15 3 21 3 21 9' />
-                    <line x1='10' x2='21' y1='14' y2='3' />
-                  </svg>
-                </a>
+                    View docs
+                    <svg
+                      aria-hidden='true'
+                      className='h-3 w-3'
+                      fill='none'
+                      stroke='currentColor'
+                      strokeWidth={2}
+                      viewBox='0 0 24 24'
+                    >
+                      <path d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6' />
+                      <polyline points='15 3 21 3 21 9' />
+                      <line x1='10' x2='21' y1='14' y2='3' />
+                    </svg>
+                  </a>
+                )}
               </div>
             </div>
 
