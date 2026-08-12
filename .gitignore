@@ -40,6 +40,7 @@ dump.rdb
 .env.development
 .env.test
 .env.production
+.azure-deploy.env
 
 # vercel
 .vercel
